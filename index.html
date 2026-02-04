@@ -1,0 +1,1836 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desvendando o Francês: Seu Guia Definitivo para Expressões Autênticas (Método Daby)</title>
+
+    <!-- Favicon - Você pode linkar o favicon do seu projeto aqui -->
+    <!-- <link rel="icon" href="/favicon.ico" type="image/x-icon"> -->
+
+    <!-- Meta description para SEO, otimizada para o público brasileiro -->
+    <meta name="description" content="Aprenda francês de forma autêntica e descomplicada com o método inovador 'Lego Disruptive Chain Block' de Daby. Guia completo de expressões francesas para brasileiros.">
+    <meta name="author" content="Daby">
+
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Desvendando o Francês: Seu Guia Definitivo para Expressões Autênticas - Método Daby">
+    <meta property="og:description" content="Aprenda francês de forma autêntica e descomplicada com o método inovador 'Lego Disruptive Chain Block' de Daby, projetado para brasileiros.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="YOUR_WEBSITE_URL_HERE">
+    <!-- <meta property="og:image" content="URL_TO_YOUR_SHARE_IMAGE.jpg"> -->
+
+    <!-- Embedded CSS para a estética NEXTATION -->
+    <style>
+        /* NEXTATION Global Colour Variables (from _variables.scss) */
+        :root {
+            --bg-main: #02030b; /* Page background */
+            --bg-gradient: radial-gradient(circle at top, #1c1f3b 0%, #050716 45%, #02030b 100%); /* Body background gradient */
+            --card-bg: rgba(15, 18, 40, 0.92); /* Lesson panels */
+            --card-soft-bg: rgba(18, 21, 50, 0.88); /* Tab cards and navigation buttons */
+            /* Neon accents */
+            --accent-cyan: #4ef2ff; /* Cyan highlight around edges */
+            --accent-pink: #ff2f92; /* Magenta highlight for buttons */
+            --accent-yello: #ffe25f; /* Accent blended in text gradients */
+            --accent-purple: #aa5dff; /* Hover glows and edges */
+            /* Text and borders */
+            --muted: rgba(255,255,255,0.85); /* Aumentei um pouco a opacidade para melhor leitura */
+            --text-color-light: #e0e0e0; /* Cor de texto mais clara para contraste */
+            --border-glow: rgba(120,120,255,0.45);
+            /* Shadows */
+            --shadow-strong: 0 0 36px rgba(130,80,255,0.6);
+            --shadow-soft: 0 0 20px rgba(0,0,0,0.65);
+            /* Radii and transitions */
+            --radius-lg: 22px;
+            --radius-md: 16px;
+            --radius-sm: 10px;
+            --transition-fast: 0.18s ease-out;
+            --transition-med: 0.28s ease-out;
+        }
+
+        /* Global Styles (from global.scss) */
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg-main); /* Fallback for gradient */
+            color: var(--muted);
+            font-family: 'Montserrat', sans-serif; /* Mantive as fontes do sistema para compatibilidade */
+            line-height: 1.8; /* Aumentei o line-height para melhor legibilidade */
+            overflow-x: hidden;
+            font-size: 1.1rem; /* Tamanho de fonte base um pouco maior */
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Space Grotesk', sans-serif; /* Mantive as fontes do sistema */
+            color: var(--accent-cyan); /* Default heading color */
+            text-shadow: 0 0 10px rgba(78, 242, 255, 0.4); /* Soft glow para headings, um pouco mais intenso */
+            margin-top: 1.5em;
+            margin-bottom: 0.8em;
+        }
+
+        h1 { font-size: 2.8rem; text-align: center; margin-top: 2em; margin-bottom: 1em; }
+        h2 { font-size: 2.2rem; margin-top: 1.8em; }
+        h3 { font-size: 1.6rem; margin-top: 1.5em; }
+
+        a {
+            color: var(--accent-pink);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+        a:hover {
+            color: var(--accent-purple);
+            text-decoration: underline;
+        }
+
+        #app-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: var(--bg-gradient); /* Deep-space purple/blue gradient */
+            position: relative;
+            overflow: hidden;
+            padding-bottom: 50px; /* Espaço para o rodapé */
+        }
+
+        /* Glowing overlays (from Global Background Elements) */
+        #app-container::before, #app-container::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.3;
+            z-index: -1;
+        }
+        #app-container::before {
+            width: 300px; height: 300px; top: 10%; left: 5%;
+            background: var(--accent-cyan);
+        }
+        #app-container::after {
+            width: 400px; height: 400px; bottom: 15%; right: 8%;
+            background: var(--accent-purple);
+        }
+
+        /* Main Content Area */
+        .main-content {
+            flex-grow: 1;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: flex;
+            gap: 30px;
+        }
+
+        /* Navigation Panel */
+        .expression-navigation {
+            flex-basis: 280px; /* Largura fixa para a navegação */
+            flex-shrink: 0;
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border-glow);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-height: calc(100vh - 120px); /* Ajusta a altura para caber na tela */
+            overflow-y: auto; /* Adiciona scroll se houver muitas expressões */
+        }
+
+        .expression-navigation h2 {
+            color: var(--accent-yello);
+            font-size: 1.4rem;
+            margin-top: 0;
+            margin-bottom: 15px;
+            text-align: center;
+            text-shadow: 0 0 6px rgba(255, 226, 95, 0.4);
+        }
+
+        .expression-navigation button {
+            background: var(--card-soft-bg);
+            color: var(--text-color-light);
+            border: 1px solid rgba(120,120,255,0.2);
+            border-radius: var(--radius-md);
+            padding: 12px 15px;
+            text-align: left;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            white-space: nowrap; /* Evita quebra de linha no texto do botão */
+            overflow: hidden;
+            text-overflow: ellipsis; /* Adiciona reticências se o texto for muito longo */
+        }
+
+        .expression-navigation button:hover {
+            background: rgba(255, 47, 146, 0.15); /* Um toque de pink no hover */
+            border-color: var(--accent-pink);
+            box-shadow: 0 0 15px rgba(255, 47, 146, 0.4);
+            transform: translateX(5px);
+        }
+
+        .expression-navigation button.active {
+            background: var(--accent-pink);
+            color: white;
+            border-color: var(--accent-pink);
+            box-shadow: var(--shadow-strong);
+            font-weight: bold;
+            transform: scale(1.02);
+        }
+
+        /* Content Display Area */
+        #expression-content-display {
+            flex-grow: 1;
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 30px;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border-glow);
+            overflow-y: auto; /* Adiciona scroll se o conteúdo for muito longo */
+        }
+
+        .expression-title {
+            color: var(--accent-yello);
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            text-shadow: 0 0 12px rgba(255, 226, 95, 0.6);
+        }
+
+        .informal-french-explanation {
+            padding: 20px;
+            background: rgba(255, 226, 95, 0.08);
+            border-left: 5px solid var(--accent-yello);
+            border-radius: var(--radius-sm);
+            margin-bottom: 30px;
+        }
+        .informal-french-explanation h2 {
+            color: var(--accent-yello);
+            margin-top: 0;
+            font-size: 1.8rem;
+        }
+        .informal-french-explanation p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        .brazilian-pronunciation-guide {
+            background: rgba(78, 242, 255, 0.08);
+            border-left: 5px solid var(--accent-cyan);
+            border-radius: var(--radius-sm);
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--text-color-light);
+        }
+        .brazilian-pronunciation-guide strong {
+            color: var(--accent-cyan);
+        }
+
+        .scenario-section, .pedagogical-points-section, .real-life-usage-section, .rewrite-challenge-section, .french-exercise-section, .french-exercise-section-2 {
+            margin-bottom: 40px;
+        }
+
+        .scenario-section h3, .pedagogical-points-section h3, .real-life-usage-section h3, .rewrite-challenge-section h3, .french-exercise-section h3, .french-exercise-section-2 h3 {
+            color: var(--accent-cyan);
+            border-bottom: 2px solid rgba(78, 242, 255, 0.2);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .scenario-section h3 span, .pedagogical-points-section h3 span, .real-life-usage-section h3 span, .rewrite-challenge-section h3 span, .french-exercise-section h3 span, .french-exercise-section-2 h3 span {
+            font-size: 1.4rem;
+        }
+
+        .animated-box {
+            background: rgba(18, 21, 50, 0.7); /* Fundo um pouco mais claro para os pontos pedagógicos */
+            border-radius: var(--radius-md);
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(120,120,255,0.15);
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .animated-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(130,80,255,0.3);
+        }
+
+        .animated-box h3 {
+            color: var(--accent-pink);
+            font-size: 1.3rem;
+            margin-top: 0;
+            margin-bottom: 15px;
+            border-bottom: 1px dashed rgba(255, 47, 146, 0.3);
+            padding-bottom: 8px;
+        }
+        .animated-box h3 span {
+            font-size: 1.3rem; /* Ajuste para o tamanho do título do ponto pedagógico */
+        }
+
+        .language-rows {
+            margin-top: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .lang-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            background: rgba(30, 35, 60, 0.6);
+            padding: 10px 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(120, 120, 255, 0.1);
+            position: relative;
+        }
+
+        .lang-label {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--accent-yello);
+            flex-shrink: 0;
+            width: 25px; /* Largura fixa para as bandeiras */
+            text-align: center;
+        }
+
+        .lang-row p {
+            margin: 0;
+            flex-grow: 1;
+            color: var(--text-color-light);
+        }
+
+        /* Real-Life Usage Section Specific Styles */
+        .real-life-usage-content {
+            background: rgba(18, 21, 50, 0.7);
+            border-left: 5px solid var(--accent-yello);
+            padding: 20px;
+            border-radius: var(--radius-md);
+        }
+        .real-life-usage-content .quote {
+            font-style: italic;
+            color: var(--accent-yello);
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+        }
+        .real-life-usage-content .source {
+            font-size: 0.95rem;
+            color: var(--muted);
+            margin-bottom: 15px;
+        }
+        .real-life-usage-content .portuguese-explanation {
+            font-size: 1rem;
+            color: var(--text-color-light);
+            line-height: 1.6;
+        }
+
+        /* Rewrite Challenge Section Specific Styles */
+        .rewrite-challenge-content {
+            background: rgba(255, 47, 146, 0.08);
+            border-left: 5px solid var(--accent-pink);
+            padding: 20px;
+            border-radius: var(--radius-md);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .rewrite-challenge-content p {
+            margin: 0;
+            color: var(--text-color-light);
+        }
+        .rewrite-challenge-content input[type="text"] {
+            padding: 10px 15px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255, 47, 146, 0.4);
+            background: rgba(0,0,0,0.3);
+            color: var(--text-color-light);
+            font-size: 1rem;
+            width: calc(100% - 30px);
+            transition: border-color var(--transition-fast);
+        }
+        .rewrite-challenge-content input[type="text"]:focus {
+            outline: none;
+            border-color: var(--accent-pink);
+            box-shadow: 0 0 8px rgba(255, 47, 146, 0.6);
+        }
+        .rewrite-challenge-content .reveal-answer-button {
+            background: var(--accent-pink);
+            color: white;
+            border: none;
+            border-radius: var(--radius-sm);
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background var(--transition-fast), transform var(--transition-fast);
+        }
+        .rewrite-challenge-content .reveal-answer-button:hover {
+            background: #e02a80;
+            transform: translateY(-2px);
+        }
+        .rewrite-challenge-content .correct-expression {
+            display: none; /* Hidden by default */
+            color: var(--accent-cyan);
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* French Exercise Section Specific Styles */
+        .french-exercise-content, .french-exercise-content-2 {
+            background: rgba(78, 242, 255, 0.08);
+            border-left: 5px solid var(--accent-cyan);
+            padding: 20px;
+            border-radius: var(--radius-md);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .french-exercise-content p, .french-exercise-content-2 p {
+            margin: 0;
+            color: var(--text-color-light);
+            font-size: 1.1rem;
+        }
+        .french-exercise-content textarea, .french-exercise-content-2 textarea {
+            padding: 10px 15px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(78, 242, 255, 0.4);
+            background: rgba(0,0,0,0.3);
+            color: var(--text-color-light);
+            font-size: 1rem;
+            width: calc(100% - 30px);
+            min-height: 80px;
+            resize: vertical;
+            transition: border-color var(--transition-fast);
+        }
+        .french-exercise-content textarea:focus, .french-exercise-content-2 textarea:focus {
+            outline: none;
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 8px rgba(78, 242, 255, 0.6);
+        }
+        .french-exercise-content .submit-exercise-button, .french-exercise-content-2 .submit-exercise-button-2 {
+            background: var(--accent-cyan);
+            color: var(--bg-main); /* Texto escuro no botão ciano */
+            border: none;
+            border-radius: var(--radius-sm);
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: background var(--transition-fast), transform var(--transition-fast);
+        }
+        .french-exercise-content .submit-exercise-button:hover, .french-exercise-content-2 .submit-exercise-button-2:hover {
+            background: #3acfe0;
+            transform: translateY(-2px);
+        }
+        .exercise-feedback {
+            display: none; /* Hidden by default */
+            font-weight: bold;
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: rgba(255,255,255,0.5);
+            font-size: 0.9rem;
+            margin-top: auto; /* Empurra o rodapé para baixo */
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 992px) {
+            .main-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .expression-navigation {
+                flex-basis: auto;
+                max-height: none;
+                overflow-y: visible;
+            }
+            .expression-navigation button {
+                white-space: normal;
+                text-overflow: clip;
+            }
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            h3 { font-size: 1.4rem; }
+            body { font-size: 1rem; }
+            .main-content { margin: 20px auto; padding: 0 15px; }
+            .expression-navigation { padding: 15px; }
+            #expression-content-display { padding: 20px; }
+            .lang-row { flex-direction: column; align-items: flex-start; gap: 8px; }
+            .lang-label { margin-bottom: 5px; }
+        }
+    </style>
+</head>
+<body>
+    <div id="app-container">
+        <header class="header">
+            <h1>Desvendando o Francês: Seu Guia Definitivo para Expressões Autênticas</h1>
+            <p class="subtitle">Método "Lego Disruptive Chain Block" por Daby — Para Brasileiros</p>
+        </header>
+
+        <div class="main-content">
+            <nav class="expression-navigation" id="expression-navigation">
+                <h2>Explorar Expressões</h2>
+                <!-- Buttons will be dynamically inserted here by JavaScript -->
+            </nav>
+
+            <main id="expression-content-display">
+                <!-- Content will be dynamically loaded here by JavaScript -->
+            </main>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2026 Daby. Todos os direitos reservados. Método "Lego Disruptive Chain Block".</p>
+        </footer>
+    </div>
+
+    <script>
+        // Data for all expressions
+        const allExpressionsData = [
+            {
+                id: 'informal-french-intro',
+                mainExpression: 'Introdução ao Francês Informal — Bem-vindo(a) ao seu guia!',
+                isInformalTab: true,
+                content: `
+                    <h2>Bem-vindo(a) ao seu Guia de Francês Informal!</h2>
+                    <p>Olá, futuro(a) francófono(a)! Que bom ter você aqui! Este guia foi criado especialmente para você, brasileiro(a), que quer ir além do francês dos livros e mergulhar no idioma como ele é realmente falado nas ruas, cafés e conversas do dia a dia na França.</p>
+                    <p>Sabe aquela sensação de entender a gramática, mas ainda se sentir "travado" na hora de conversar? Ou de não pegar as piadas e as nuances das conversas? Isso é super comum! O francês informal, com suas expressões idiomáticas, gírias e contrações, é um universo à parte, mas que, uma vez desvendado, vai te dar uma confiança enorme para se comunicar.</p>
+                    <p>Com o método "Lego Disruptive Chain Block" de Daby, vamos construir seu conhecimento peça por peça, de forma lógica e divertida. Cada "bloco" é uma expressão, e vamos explorá-la em detalhes, com cenários realistas, dicas de pronúncia para brasileiros, exemplos de uso em contexto real (filmes, músicas!), e até exercícios para você praticar.</p>
+                    <p>Prepare-se para desmistificar o francês e falar como um(a) verdadeiro(a) nativo(a)! Vamos começar?</p>
+                `
+            },
+            {
+                id: 'vous-en-pensez-quoi',
+                mainExpression: 'Vous en pensez quoi ? — O que vocês acham?',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Vuz an pansê coá?"** (O "vuz" é como "vôz" em "voz", mas com o "z" sutil. O "an" é nasal, como em "pão". O "pansê" é como "pensar", mas com o "r" francês. O "coá" é como "quá" em "quase", mas com o "o" mais fechado.)',
+                scenario: {
+                    french: 'Vous et vos amis discutez des plans pour le week-end et vous voulez connaître leur avis sur une idée de sortie.',
+                    portuguese: 'Você e seus amigos estão discutindo planos para o fim de semana e você quer saber a opinião deles sobre uma ideia de passeio.',
+                    english: 'You and your friends are discussing weekend plans and you want to know their opinion on an outing idea.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Vous en pensez quoi ?" (Vous - vocês/o senhor/a senhora; en - disso/a respeito; pensez - pensam; quoi - o quê?)',
+                        portuguese: 'Literalmente: "Vocês disso pensam o quê?" ou "O que vocês pensam a respeito disso?".',
+                        english: 'Literally: "You of it think what?" or "What do you think about it?".'
+                    },
+                    contextualMeaning: {
+                        french: 'C\'est une manière très courante et directe de demander l\'opinion de plusieurs personnes ou d\'une personne que l\'on vouvoie. C\'est l\'équivalent de "Qu\'en pensez-vous ?" mais dans un registre plus familier. Si vous parlez à une seule personne que vous tutoyez, vous direz "Tu en penses quoi ?".',
+                        portuguese: 'É uma forma muito comum e direta de pedir a opinião de várias pessoas ou de alguém a quem você trata formalmente (com "vous"). É o equivalente de "Qu\'en pensez-vous?", mas em um registro mais familiar. Se você estiver falando com uma única pessoa que você trata informalmente (com "tu"), você dirá "Tu en penses quoi?".',
+                        english: 'It\'s a very common and direct way to ask for the opinion of several people or someone you address formally (with "vous"). It\'s the equivalent of "Qu\'en pensez-vous?", but in a more familiar register. If you\'re speaking to a single person you address informally (with "tu"), you would say "Tu en penses quoi?".'
+                    },
+                    pronunciationTips: {
+                        french: 'Faites attention à la liaison entre "vous" et "en" (vouz-en). Le "en" est un son nasal. Le "quoi" se prononce comme "kwa".',
+                        portuguese: 'Atenção à ligação entre "vous" e "en" (vuz-an). O "en" é um som nasal, como o "an" de "cantar". O "quoi" se pronuncia como "coá".',
+                        english: 'Pay attention to the liaison between "vous" and "en" (vouz-en). The "en" is a nasal sound. "Quoi" is pronounced like "kwa".'
+                    },
+                    rolePlay: {
+                        french: 'A: "J\'ai pensé à aller au Louvre ce samedi. Vous en pensez quoi ?" B: "Oh, c\'est une bonne idée ! Mais il y aura beaucoup de monde, non ?"',
+                        portuguese: 'A: "Pensei em ir ao Louvre neste sábado. O que vocês acham?" B: "Ah, é uma boa ideia! Mas vai ter muita gente, não?"',
+                        english: 'A: "I thought about going to the Louvre this Saturday. What do you think about it?" B: "Oh, that\'s a good idea! But it will be crowded, won\'t it?"'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Cette expression montre que vous valorisez l\'avis des autres et que vous êtes ouvert à la discussion. C\'est une invitation à partager des idées.',
+                        portuguese: 'Essa expressão mostra que você valoriza a opinião dos outros e que está aberto à discussão. É um convite para compartilhar ideias.',
+                        english: 'This expression shows that you value others\' opinions and are open to discussion. It\'s an invitation to share ideas.'
+                    },
+                    highlightedWords: {
+                        french: 'Pensez (pensar), Quoi (o quê), En (disso/a respeito)',
+                        portuguese: 'Pensez (pensar), Quoi (o quê), En (disso/a respeito)',
+                        english: 'Pensez (think), Quoi (what), En (about it/of it)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'On devrait changer la stratégie marketing. Vous en pensez quoi ?',
+                            'J\'ai trouvé un nouvel appartement. Vous en pensez quoi ?',
+                            'Ce film est incroyable, non ? Vous en pensez quoi ?'
+                        ],
+                        portuguese: [
+                            'Deveríamos mudar a estratégia de marketing. O que vocês acham?',
+                            'Encontrei um novo apartamento. O que você acha?',
+                            'Este filme é incrível, não é? O que você achou?'
+                        ],
+                        english: [
+                            'We should change the marketing strategy. What do you think about it?',
+                            'I found a new apartment. What do you think about it?',
+                            'This movie is incredible, isn\'t it? What do you think about it?'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« On a une nouvelle proposition pour le projet. Vous en pensez quoi, l\'équipe ? »',
+                        source: 'Diálogo de reunião de trabalho (contexto corporativo)',
+                        portugueseExplanation: 'Aqui, a expressão é usada em um ambiente profissional para solicitar a opinião da equipe sobre uma nova proposta, mostrando abertura para o feedback.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "Vous en pensez quoi ?" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Imaginez que vous êtes avec des amis français et vous venez de visiter une exposition d\'art moderne. Comment demanderiez-vous leur opinion sur l\'exposition en utilisant l\'expression apprise ?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                },
+                frenchExercise2: {
+                    question: 'Votre ami(e) vous propose un voyage en camping, mais vous n\'êtes pas très enthousiaste. Comment utiliseriez-vous "Vous en pensez quoi ?" pour demander plus de détails ou exprimer une légère hésitation, tout en sollicitant son avis sur une alternative ?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                }
+            },
+            {
+                id: 'cest-pas-grave',
+                mainExpression: 'C\'est pas grave — Não tem problema / Tudo bem',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Sê pá gráv"** (O "sê" é como "cê" em "você". O "pá" é o "pas" informal, sem o "nê" mudo. O "gráv" tem o "r" francês, raspado na garganta, e o "v" é como em português.)',
+                scenario: {
+                    french: 'Vous avez accidentellement renversé un peu de café sur la table d\'un ami, et il vous rassure.',
+                    portuguese: 'Você acidentalmente derramou um pouco de café na mesa de um amigo, e ele te tranquiliza.',
+                    english: 'You accidentally spilled some coffee on a friend\'s table, and they reassure you.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Ce n\'est pas grave." (Ce - isso; n\'est pas - não é; grave - grave). La forme "C\'est pas grave" est la version orale et informelle, où le "ne" de la négation est souvent omis.',
+                        portuguese: 'Literalmente: "Isso não é grave". A forma "C\'est pas grave" é a versão oral e informal, onde o "ne" da negação é frequentemente omitido.',
+                        english: 'Literally: "It is not serious." The form "C\'est pas grave" is the oral and informal version, where the "ne" of the negation is often omitted.'
+                    },
+                    contextualMeaning: {
+                        french: 'Utilisé pour minimiser un problème, rassurer quelqu\'un, ou indiquer que quelque chose n\'a pas d\'importance. C\'est une expression très courante pour dire "tudo bem", "não se preocupe", "não é nada demais".',
+                        portuguese: 'Usado para minimizar um problema, tranquilizar alguém ou indicar que algo não tem importância. É uma expressão muito comum para dizer "tudo bem", "não se preocupe", "não é nada demais".',
+                        english: 'Used to minimize a problem, reassure someone, or indicate that something is not important. It\'s a very common expression meaning "it\'s okay", "don\'t worry", "it\'s no big deal".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "C\'est" se prononce comme "sè". Le "pas" est souvent réduit à "pa" dans la conversation informelle. Le "grave" se prononce avec le "r" roulé français.',
+                        portuguese: 'O "C\'est" se pronuncia como "sê". O "pas" é frequentemente reduzido a "pá" na conversa informal. O "grave" se pronuncia com o "r" francês, raspado na garganta.',
+                        english: '"C\'est" is pronounced like "seh". "Pas" is often reduced to "pa" in informal conversation. "Grave" is pronounced with the French guttural "r".'
+                    },
+                    rolePlay: {
+                        french: 'A: "Oh non, j\'ai oublié les clés !" B: "C\'est pas grave, j\'ai un double."\n\nA: "Désolé pour le retard." B: "C\'est pas grave, on vient juste d\'arriver."',
+                        portuguese: 'A: "Ah não, esqueci as chaves!" B: "Não tem problema, eu tenho uma cópia."\n\nA: "Desculpe pelo atraso." B: "Tudo bem, acabamos de chegar."',
+                        english: 'A: "Oh no, I forgot the keys!" B: "It\'s okay, I have a spare."\n\nA: "Sorry for being late." B: "It\'s okay, we just arrived."'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Cette expression transmet de l\'empathie, de la compréhension et une volonté de minimiser le stress ou la culpabilité de l\'autre personne.',
+                        portuguese: 'Essa expressão transmite empatia, compreensão e uma vontade de minimizar o estresse ou a culpa da outra pessoa.',
+                        english: 'This expression conveys empathy, understanding, and a willingness to minimize the other person\'s stress or guilt.'
+                    },
+                    highlightedWords: {
+                        french: 'Grave (sério/grave), Pas (não)',
+                        portuguese: 'Grave (sério/grave), Pas (não)',
+                        english: 'Grave (serious), Pas (not)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Tu as cassé le verre ? C\'est pas grave, il y en a d\'autres.',
+                            'J\'ai fait une petite erreur. C\'est pas grave, ça arrive.',
+                            'On a raté le bus, mais c\'est pas grave, le prochain arrive dans 5 minutes.'
+                        ],
+                        portuguese: [
+                            'Você quebrou o copo? Não tem problema, tem outros.',
+                            'Cometi um pequeno erro. Tudo bem, acontece.',
+                            'Perdemos o ônibus, mas não tem problema, o próximo chega em 5 minutos.'
+                        ],
+                        english: [
+                            'You broke the glass? It\'s okay, there are others.',
+                            'I made a small mistake. It\'s okay, it happens.',
+                            'We missed the bus, but it\'s okay, the next one arrives in 5 minutes.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Ne t\'inquiète pas pour ça, c\'est pas grave du tout. On trouvera une solution. »',
+                        source: 'Diálogo de filme (cena de apoio entre amigos)',
+                        portugueseExplanation: 'Aqui, a expressão é usada para tranquilizar alguém que está preocupado, reforçando que a situação não é séria e que uma solução será encontrada.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "C\'est pas grave" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Votre ami(e) français(e) vous dit qu\'il/elle a oublié de vous envoyer un document importante. Comment o/a tranquilizaria usando "C\'est pas grave" e adicionando uma frase para minimizar a situação?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                },
+                frenchExercise2: {
+                    question: 'Vous êtes en train de cuisiner avec un(e) ami(e) et il/elle fait tomber un peu de farine par terre. Comment réagiriez-vous pour le/la rassurer en utilisant "C\'est pas grave" ?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                }
+            },
+            {
+                id: 'ca-marche',
+                mainExpression: 'Ça marche ! — Combinado! / Funciona!',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Sá márch!"** (O "sá" é como "sá" em "sábado". O "márch" tem o "r" francês, raspado na garganta, e o "ch" é como "x" em "xícara".)',
+                scenario: {
+                    french: 'Vous êtes en train de fixer un rendez-vous avec un ami pour le lendemain.',
+                    portuguese: 'Você está marcando um encontro com um amigo para o dia seguinte.',
+                    english: 'You are setting up a meeting with a friend for the next day.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Cela marche !" (Ça - isso; marche - anda/funciona). "Marcher" significa "andar" ou "funcionar".',
+                        portuguese: 'Literalmente: "Isso anda!" ou "Isso funciona!". O verbo "marcher" significa "andar" ou "funcionar".',
+                        english: 'Literally: "That walks!" or "That works!". The verb "marcher" means "to walk" or "to work/function".'
+                    },
+                    contextualMeaning: {
+                        french: 'Cette expression a deux sens principaux : 1. "Ça fonctionne" (pour une machine, une idée, un plan). 2. "C\'est d\'accord", "c\'est bon", "combiné" (pour accepter une proposition ou un rendez-vous). C\'est très polyvalent et informel.',
+                        portuguese: 'Essa expressão tem dois sentidos principais: 1. "Isso funciona" (para uma máquina, uma ideia, um plano). 2. "Está de acordo", "está bom", "combinado" (para aceitar uma proposta ou um encontro). É muito versátil e informal.',
+                        english: 'This expression has two main meanings: 1. "It works" (for a machine, an idea, a plan). 2. "It\'s agreed", "it\'s good", "deal" (to accept a proposal or an appointment). It\'s very versatile and informal.'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "Ça" se prononce comme "sa". Le "marche" se prononce avec le "r" français et le son "ch" comme dans "chat".',
+                        portuguese: 'O "Ça" se pronuncia como "sá". O "marche" se pronuncia com o "r" francês, raspado na garganta, e o "ch" como "x" em "xícara".',
+                        english: '"Ça" is pronounced like "sa". "Marche" is pronounced with the French guttural "r" and the "sh" sound as in "shoe".'
+                    },
+                    rolePlay: {
+                        french: 'A: "On se voit à 19h devant le cinéma ?" B: "Oui, ça marche !" \n\nA: "J\'ai essayé de réparer l\'ordinateur, et maintenant ça marche !" B: "Super !"',
+                        portuguese: 'A: "A gente se encontra às 19h na frente do cinema?" B: "Sim, combinado!" \n\nA: "Tentei consertar o computador, e agora funciona!" B: "Ótimo!"',
+                        english: 'A: "Shall we meet at 7 PM in front of the cinema?" B: "Yes, that works!" \n\nA: "I tried to fix the computer, and now it works!" B: "Great!"'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Utiliser "Ça marche !" pour accepter quelque chose montre de l\'enthousiasme et de la facilité. Pour un objet, cela exprime la satisfaction que quelque chose fonctionne comme prévu.',
+                        portuguese: 'Usar "Ça marche!" para aceitar algo mostra entusiasmo e facilidade. Para um objeto, expressa a satisfação de que algo funciona como esperado.',
+                        english: 'Using "Ça marche!" to accept something shows enthusiasm and ease. For an object, it expresses satisfaction that something works as expected.'
+                    },
+                    highlightedWords: {
+                        french: 'Ça (isso), Marche (funciona/anda)',
+                        portuguese: 'Ça (isso), Marche (funciona/anda)',
+                        english: 'Ça (that/it), Marche (works/walks)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Je te propose de dîner ensemble ce soir. Ça marche ?',
+                            'Le nouveau système de réservation, ça marche bien ?',
+                            'Si on fait comme ça, ça marche pour tout le monde.'
+                        ],
+                        portuguese: [
+                            'Eu te proponho jantar juntos esta noite. Combinado?',
+                            'O novo sistema de reservas, funciona bem?',
+                            'Se fizermos assim, funciona para todo mundo.'
+                        ],
+                        english: [
+                            'I suggest we have dinner together tonight. Does that work?',
+                            'The new booking system, does it work well?',
+                            'If we do it this way, it works for everyone.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« On se retrouve à la gare à 10h ? — Oui, ça marche ! »',
+                        source: 'Diálogo de série de TV (marcando um encontro)',
+                        portugueseExplanation: 'Neste contexto, "Ça marche !" é uma forma rápida e informal de confirmar um plano ou um encontro, significando "Combinado!" ou "Fechado!".'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "Ça marche !" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Votre ami(e) vous propose de faire du vélo dimanche matin. Vous êtes d\'accord. Comment lui répondriez-vous en utilisant "Ça marche !" ?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                },
+                frenchExercise2: {
+                    question: 'Vous avez une idée pour résoudre un problème au travail. Après l\'avoir expliquée à votre collègue, comment lui demanderiez-vous si votre solution "fonctionne" pour lui/elle, en utilisant "Ça marche !" ?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                }
+            },
+            {
+                id: 'je-m-en-fous',
+                mainExpression: 'Je m\'en fous ! — Não estou nem aí! / Não me importo!',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Jã man fú!"** (O "jã" é como "jã" em "já", mas com o "j" suave. O "man" é nasal, como em "mãe". O "fú" é como "fu" em "fúria", mas com o "u" francês, bico e língua para frente.)',
+                scenario: {
+                    french: 'Quelqu\'un essaie de vous provoquer avec des critiques insignifiantes, mais vous ne vous laissez pas atteindre.',
+                    portuguese: 'Alguém tenta te provocar com críticas insignificantes, mas você não se deixa abalar.',
+                    english: 'Someone tries to provoke you with insignificant criticism, but you don\'t let it get to you.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Je me en fous." (Je - eu; me - me; en - disso/a respeito; fous - verbo "foutre", que é une version vulgaire de "faire" ou "mettre").',
+                        portuguese: 'Literalmente: "Eu me fodo disso" ou "Eu me coloco fora disso". O verbo "foutre" é uma versão vulgar de "fazer" ou "colocar".',
+                        english: 'Literally: "I myself of it screw/put." The verb "foutre" is a vulgar version of "to do" or "to put".'
+                    },
+                    contextualMeaning: {
+                        french: 'C\'est une expression très familière et souvent vulgaire pour exprimer un désintérêt total, de l\'indifférence ou du mépris. Équivalent à "Je m\'en fiche" (moins vulgaire) ou "Ça m\'est égal". En portugais, seria "Tô nem aí", "Não dou a mínima", "Que se dane!".',
+                        portuguese: 'É uma expressão muito familiar e frequentemente vulgar para expressar total desinteresse, indiferença ou desprezo. Equivalente a "Je m\'en fiche" (menos vulgar) ou "Ça m\'est égal". Em português, seria "Tô nem aí", "Não dou a mínima", "Que se dane!".',
+                        english: 'This is a very familiar and often vulgar expression to convey total disinterest, indifference, or contempt. Equivalent to "Je m\'en fiche" (less vulgar) or "Ça m\'est égal". In English, it would be "I don\'t give a damn", "I don\'t care", "Screw it!".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "Je m\'en" se prononce comme un seul son nasal "jman". Le "fous" a le "ou" comme dans "loup" et le "s" est muet.',
+                        portuguese: 'O "Je m\'en" se pronuncia como um som nasal único "jã-man". O "fous" tem o "u" francês (bico e língua para frente) e o "s" é mudo.',
+                        english: '"Je m\'en" is pronounced as a single nasal sound "jman". "Fous" has the "oo" sound as in "moon" and the "s" is silent.'
+                    },
+                    rolePlay: {
+                        french: 'A: "Les gens disent que ta nouvelle coiffure est bizarre." B: "Je m\'en fous ! J\'aime bien."\n\nA: "Tu ne devrais pas ignorer les règles." B: "Je m\'en fous des règles !"',
+                        portuguese: 'A: "As pessoas dizem que seu novo corte de cabelo é estranho." B: "Não estou nem aí! Eu gosto."\n\nA: "Você não deveria ignorar as regras." B: "Não estou nem aí para as regras!"',
+                        english: 'A: "People say your new haircut is weird." B: "I don\'t care! I like it."\n\nA: "You shouldn\'t ignore the rules." B: "I don\'t give a damn about the rules!"'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Utiliser cette expression indique un fort sentiment d\'indépendance, de rébellion ou de dédain face à l\'opinion ou aux attentes des autres. À utiliser avec prudence en raison de sa vulgarité.',
+                        portuguese: 'Usar essa expressão indica um forte sentimento de independência, rebeldia ou desdém diante da opinião ou das expectativas dos outros. Use com cautela devido à sua vulgaridade.',
+                        english: 'Using this expression indicates a strong sense of independence, rebellion, or disdain for others\' opinions or expectations. Use with caution due to its vulgarity.'
+                    },
+                    highlightedWords: {
+                        french: 'Fous (verbo "foutre"), En (disso/a respeito)',
+                        portuguese: 'Fous (verbo "foutre"), En (disso/a respeito)',
+                        english: 'Fous (verb "foutre"), En (about it/of it)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Il peut dire ce qu\'il veut, je m\'en fous complètement.',
+                            'Je m\'en fous de l\'argent, je veux juste être heureux.',
+                            'On a perdu le match, mais je m\'en fous, on s\'est bien amusés.'
+                        ],
+                        portuguese: [
+                            'Ele pode dizer o que quiser, não estou nem aí completamente.',
+                            'Não estou nem aí para o dinheiro, só quero ser feliz.',
+                            'Perdemos o jogo, mas não estou nem aí, nos divertimos muito.'
+                        ],
+                        english: [
+                            'He can say what he wants, I don\'t give a damn.',
+                            'I don\'t care about money, I just want to be happy.',
+                            'We lost the game, but I don\'t care, we had a lot of fun.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Les critiques ? Je m\'en fous ! Je fais ma musique pour moi. »',
+                        source: 'Entrevista com um músico (expressando desapego à opinião alheia)',
+                        portugueseExplanation: 'Neste contexto, o músico usa a expressão para mostrar que não se importa com as críticas, focando em sua própria paixão e arte. Reflete uma atitude de autoconfiança e desdém.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "Je m\'en fous !" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Imaginez que alguém está tentando te convencer a fazer algo que você realmente não quer. Como você expressaria sua total indiferença de forma informal e um pouco forte, usando "Je m\'en fous !" ?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                },
+                frenchExercise2: {
+                    question: 'Vous êtes em uma discussão com um amigo sobre qual time de futebol é o melhor. Você não se importa com futebol. Como você usaria "Je m\'en fous !" para encerrar a discussão e mostrar sua falta de interesse?',
+                    placeholder: 'Écrivez votre resposta ici...'
+                }
+            },
+            {
+                id: 'cest-n-importe-quoi',
+                mainExpression: 'C\'est n\'importe quoi ! — Que absurdo! / Que bobagem!',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Sê nan-pórt coá!"** (O "sê" é como "cê" em "você". O "nan-pórt" tem o "an" nasal e o "t" mudo. O "coá" é como "quá" em "quase", mas com o "o" mais fechado.)',
+                scenario: {
+                    french: 'Votre ami(e) vous raconte une histoire complètement invraisemblable ou une décision absurde qui a été prise.',
+                    portuguese: 'Seu amigo(a) te conta uma história completamente inacreditável ou uma decisão absurda que foi tomada.',
+                    english: 'Your friend tells you a completely unbelievable story or an absurd decision that was made.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "C\'est n\'importe quoi." (C\'est - isso é; n\'importe quoi - qualquer coisa/não importa o quê).',
+                        portuguese: 'Literalmente: "Isso é qualquer coisa" ou "Isso não importa o quê".',
+                        english: 'Literally: "It\'s anything" or "It doesn\'t matter what".'
+                    },
+                    contextualMeaning: {
+                        french: 'Utilisé pour exprimer l\'indignation, le désaccord, la surprise face à quelque chose d\'absurde, d\'illogique, de ridicule ou de faux. C\'est une réaction forte à une situation insensée. En portugais, seria "Que absurdo!", "Que bobagem!", "Não faz sentido!", "É uma palhaçada!".',
+                        portuguese: 'Usado para expressar indignação, desacordo, surpresa diante de algo absurdo, ilógico, ridículo ou falso. É uma reação forte a uma situação sem sentido. Em português, seria "Que absurdo!", "Que bobagem!", "Não faz sentido!", "É uma palhaçada!".',
+                        english: 'Used to express indignation, disagreement, or surprise at something absurd, illogical, ridiculous, or false. It\'s a strong reaction to a senseless situation. In English, it would be "That\'s nonsense!", "That\'s ridiculous!", "That\'s rubbish!".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "n\'importe" se prononce avec le "n" nasal et le "t" final est souvent muet. Le "quoi" est comme "kwa".',
+                        portuguese: 'O "n\'importe" se pronuncia com o "n" nasal (como em "an" de "cantar") e o "t" final é frequentemente mudo. O "quoi" é como "coá".',
+                        english: '"N\'importe" is pronounced with the nasal "n" and the final "t" is often silent. "Quoi" is like "kwa".'
+                    },
+                    rolePlay: {
+                        french: 'A: "Ils ont décidé d\'annuler le concert à la dernière minute !" B: "C\'est n\'importe quoi ! J\'avais déjà acheté mes billets."\n\nA: "Le gouvernement a augmenté les impôts de 20%." B: "Mais c\'est n\'importe quoi !"',
+                        portuguese: 'A: "Eles decidiram cancelar o show no último minuto!" B: "Que absurdo! Eu já tinha comprado meus ingressos."\n\nA: "O governo aumentou os impostos em 20%." B: "Mas que absurdo!"',
+                        english: 'A: "They decided to cancel the concert at the last minute!" B: "That\'s ridiculous! I had already bought my tickets."\n\nA: "The government increased taxes by 20%." B: "But that\'s nonsense!"'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Cette expression véhicule un sentiment de frustration, de colère ou d\'incrédulité face à une situation perçue comme injuste, illogique ou complètement déraisonnable.',
+                        portuguese: 'Essa expressão transmite um sentimento de frustração, raiva ou incredulidade diante de uma situação percebida como injusta, ilógica ou completamente irracional.',
+                        english: 'This expression conveys a feeling of frustration, anger, or disbelief in the face of a situation perceived as unfair, illogical, or completely unreasonable.'
+                    },
+                    highlightedWords: {
+                        french: 'N\'importe quoi (qualquer coisa/absurdo)',
+                        portuguese: 'N\'importe quoi (qualquer coisa/absurdo)',
+                        english: 'N\'importe quoi (anything/nonsense)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Le prix de l\'essence a encore augmenté, c\'est n\'importe quoi !',
+                            'Son explication pour son retard, c\'est n\'importe quoi, il ment !',
+                            'Ce nouveau règlement est vraiment n\'importe quoi, personne ne le comprend.'
+                        ],
+                        portuguese: [
+                            'O preço da gasolina aumentou de novo, que absurdo!',
+                            'A explicação dele para o atraso, é uma bobagem, ele está mentindo!',
+                            'Este novo regulamento é realmente um absurdo, ninguém o entende.'
+                        ],
+                        english: [
+                            'The price of gas has gone up again, that\'s ridiculous!',
+                            'His explanation for being late, that\'s nonsense, he\'s lying!',
+                            'This new regulation is really rubbish, nobody understands it.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Mais c\'est n\'importe quoi ce qu\'il dit à la télé ! Il ne connaît rien au sujet. »',
+                        source: 'Comentário em redes sociais (reagindo a uma notícia ou declaração)',
+                        portugueseExplanation: 'Aqui, a expressão é usada para criticar veementemente uma declaração na televisão, indicando que o que foi dito é completamente sem sentido ou falso. É uma reação de indignação.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "C\'est n\'importe quoi !" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Você está assistindo a um programa de TV e o apresentador faz uma afirmação que você considera completamente absurda. Como você reagiria, expressando sua indignação em francês?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                },
+                frenchExercise2: {
+                    question: 'Imaginez que seu amigo(a) está te contando sobre uma nova regra no trabalho que ele/ela acha totalmente ilógica e injusta. Como você expressaria seu apoio e concordância com a indignação dele/dela, usando "C\'est n\'importe quoi !" ?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                }
+            },
+            {
+                id: 'cest-pas-terrible',
+                mainExpression: 'C\'est pas terrible — Não é grande coisa / Não é lá essas coisas',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Sê pá teríbl"** (O "sê" é como "cê" em "você". O "pá" é o "pas" informal. O "teríbl" tem o "r" francês e o "bl" suave no final.)',
+                scenario: {
+                    french: 'Un ami vous demande votre avis sur un nouveau restaurant que vous venez d\'essayer, et vous n\'avez pas été très impressionné(e).',
+                    portuguese: 'Um amigo te pergunta sua opinião sobre um novo restaurante que você acabou de experimentar, e você não ficou muito impressionado(a).',
+                    english: 'A friend asks your opinion on a new restaurant you just tried, and you weren\'t very impressed.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Ce n\'est pas terrible." (Ce - isso; n\'est pas - não é; terrible - terrível). La forme "C\'est pas terrible" est la version orale et informelle.',
+                        portuguese: 'Literalmente: "Isso não é terrível". A forma "C\'est pas terrible" é a versão oral e informal.',
+                        english: 'Literally: "It is not terrible." The form "C\'est pas terrible" is the oral and informal version.'
+                    },
+                    contextualMeaning: {
+                        french: 'Contrairement à ce que la traduction littérale pourrait suggérer, "C\'est pas terrible" signifie en fait "ce n\'est pas très bon", "ce n\'est pas génial", "c\'est moyen". C\'est une manière polie mais claire d\'exprimer une déception ou un manque d\'enthousiasme. En portugais, seria "Não é grande coisa", "Não é lá essas coisas", "É mais ou menos".',
+                        portuguese: 'Ao contrário do que a tradução literal pode sugerir, "C\'est pas terrible" significa na verdade "não é muito bom", "não é genial", "é mediano". É uma forma educada, mas clara, de expressar decepção ou falta de entusiasmo. Em português, seria "Não é grande coisa", "Não é lá essas coisas", "É mais ou menos".',
+                        english: 'Contrary to what the literal translation might suggest, "C\'est pas terrible" actually means "it\'s not very good", "it\'s not great", "it\'s mediocre". It\'s a polite but clear way to express disappointment or a lack of enthusiasm. In English, it would be "It\'s not great", "It\'s nothing special", "It\'s so-so".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "pas" est souvent réduit à "pa". Le "terrible" se prononce avec le "r" français et le "e" final est souvent muet.',
+                        portuguese: 'O "pas" é frequentemente reduzido a "pá". O "terrible" se pronuncia com o "r" francês, raspado na garganta, e o "e" final é frequentemente mudo.',
+                        english: '"Pas" is often reduced to "pa". "Terrible" is pronounced with the French guttural "r" and the final "e" is often silent.'
+                    },
+                    rolePlay: {
+                        french: 'A: "Alors, tu as aimé le nouveau film ?" B: "Bof, c\'est pas terrible. J\'ai vu mieux."\n\nA: "Comment tu trouves mon nouveau pull ?" B: "Euh... c\'est pas terrible, la couleur ne te va pas trop."',
+                        portuguese: 'A: "E então, você gostou do novo filme?" B: "Ah, não é grande coisa. Já vi melhores."\n\nA: "O que você achou do meu novo suéter?" B: "Hum... não é lá essas coisas, a cor não te cai muito bem."',
+                        english: 'A: "So, did you like the new movie?" B: "Meh, it\'s not great. I\'ve seen better."\n\nA: "How do you like my new sweater?" B: "Uh... it\'s not great, the color doesn\'t suit you much."'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Cette expression permet d\'exprimer une critique ou une déception de manière atténuée, évitant d\'être trop direct ou offensant, tout en restant honnête.',
+                        portuguese: 'Essa expressão permite expressar uma crítica ou decepção de forma atenuada, evitando ser muito direto ou ofensivo, mas ainda sendo honesto.',
+                        english: 'This expression allows for criticism or disappointment to be expressed in a softened way, avoiding being too direct or offensive, while still being honest.'
+                    },
+                    highlightedWords: {
+                        french: 'Terrible (terrível, mas aqui com sentido oposto), Pas (não)',
+                        portuguese: 'Terrible (terrível, mas aqui com sentido oposto), Pas (não)',
+                        english: 'Terrible (terrible, but here with opposite meaning), Pas (not)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Le service dans ce café, c\'est pas terrible.',
+                            'J\'ai goûté leur spécialité, c\'est pas terrible du tout.',
+                            'Son idée pour la fête, c\'est pas terrible, on devrait trouver autre chose.'
+                        ],
+                        portuguese: [
+                            'O serviço neste café, não é grande coisa.',
+                            'Experimentei a especialidade deles, não é nada demais.',
+                            'A ideia dele para a festa, não é lá essas coisas, deveríamos encontrar outra coisa.'
+                        ],
+                        english: [
+                            'The service in this cafe, it\'s not great.',
+                            'I tasted their specialty, it\'s not great at all.',
+                            'His idea for the party, it\'s not great, we should find something else.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« J\'ai regardé le nouveau film, et franchement, c\'est pas terrible. Je m\'attendais à mieux. »',
+                        source: 'Crítica de filme em blog pessoal',
+                        portugueseExplanation: 'Aqui, a expressão é usada para dar uma crítica suave a um filme, indicando que ele não atendeu às expectativas, mas sem ser excessivamente negativo. É uma forma comum de expressar uma opinião morna.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "C\'est pas terrible" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Seu amigo(a) te pergunta o que você achou do novo álbum de um artista que vocês dois gostam. Você não ficou muito impressionado(a). Como você expressaria sua opinião de forma educada, mas sincera, usando "C\'est pas terrible" ?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                },
+                frenchExercise2: {
+                    question: 'Você experimentou um prato novo em um restaurante e não gostou muito, mas não quer ser rude. Como você descreveria sua experiência para um garçom ou amigo, usando "C\'est pas terrible" para indicar que não foi uma experiência excepcional?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                }
+            },
+            {
+                id: 'cest-chiant',
+                mainExpression: 'C\'est chiant ! — Que saco! / Que chato!',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Sê xiãn!"** (O "sê" é como "cê" em "você". O "xiãn" tem o "ch" como "x" em "xícara" e o "an" nasal, como em "pão".)',
+                scenario: {
+                    french: 'Vous êtes coincé(e) dans les embouteillages depuis une heure et vous commencez à perdre patience.',
+                    portuguese: 'Você está preso(a) no engarrafamento há uma hora e começa a perder a paciência.',
+                    english: 'You\'ve been stuck in traffic for an hour and you\'re starting to lose patience.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "C\'est chiant." (C\'est - isso é; chiant - adjetivo dérivé du verbe "chier", qui est vulgaire et signifie "cagar").',
+                        portuguese: 'Literalmente: "Isso é cagante". O adjetivo "chiant" é derivado do verbo "chier", que é vulgar e significa "cagar".',
+                        english: 'Literally: "It\'s shitting." The adjective "chiant" is derived from the verb "chier", which is vulgar and means "to shit".'
+                    },
+                    contextualMeaning: {
+                        french: 'C\'est une expression très familière et un peu vulgaire pour dire que quelque chose est ennuyeux, agaçant, pénible ou exaspérant. C\'est l\'équivalent de "Que saco!", "Que chato!", "É um porre!" en portugais. À utiliser avec des amis proches ou dans des situations informelles.',
+                        portuguese: 'É uma expressão muito familiar e um pouco vulgar para dizer que algo é chato, irritante, penoso ou exasperante. É o equivalente de "Que saco!", "Que chato!", "É um porre!" em português. Use com amigos próximos ou em situações informais.',
+                        english: 'This is a very familiar and somewhat vulgar expression to say that something is boring, annoying, tiresome, or exasperating. It\'s the equivalent of "What a pain!", "How annoying!", "It\'s a drag!" in English. Use with close friends or in informal situations.'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "ch" se prononce comme le "ch" de "chat". Le "iant" est un son nasal, comme le "an" de "cantar".',
+                        portuguese: 'O "ch" se pronuncia como "x" em "xícara". O "iant" é um som nasal, como o "an" de "cantar".',
+                        english: 'The "ch" is pronounced like the "sh" in "shoe". The "iant" is a nasal sound, like the "ahn" in "chant".'
+                    },
+                    rolePlay: {
+                        french: 'A: "On doit remplir tous ces papiers encore ?" B: "Oui, c\'est chiant, mais on n\'a pas le choix."\n\nA: "Mon ordinateur est super lent aujourd\'hui." B: "Ah, c\'est chiant ça !"',
+                        portuguese: 'A: "Temos que preencher todos esses papéis de novo?" B: "Sim, que saco, mas não temos escolha."\n\nA: "Meu computador está super lento hoje." B: "Ah, que chato isso!"',
+                        english: 'A: "Do we have to fill out all these papers again?" B: "Yeah, it\'s a pain, but we have no choice."\n\nA: "My computer is super slow today." B: "Ah, that\'s annoying!"'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Exprime une forte irritation, de l\'ennui ou de la frustration face à une situation ou une tâche désagréable. C\'est un défouloir verbal.',
+                        portuguese: 'Expressa uma forte irritação, tédio ou frustração diante de uma situação ou tarefa desagradável. É um desabafo verbal.',
+                        english: 'Expresses strong irritation, boredom, or frustration with an unpleasant situation or task. It\'s a verbal outlet.'
+                    },
+                    highlightedWords: {
+                        french: 'Chiant (chato/irritante), C\'est (isso é)',
+                        portuguese: 'Chiant (chato/irritante), C\'est (isso é)',
+                        english: 'Chiant (annoying/boring), C\'est (it is)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Attendre dans la file, c\'est vraiment chiant.',
+                            'Ce devoir est tellement long, c\'est chiant à faire.',
+                            'Mon voisin fait du bruit tous les soirs, c\'est chiant !'
+                        ],
+                        portuguese: [
+                            'Esperar na fila, é realmente um saco.',
+                            'Essa tarefa é tão longa, é chato de fazer.',
+                            'Meu vizinho faz barulho todas as noites, que saco!'
+                        ],
+                        english: [
+                            'Waiting in line, it\'s really annoying.',
+                            'This homework is so long, it\'s a pain to do.',
+                            'My neighbor makes noise every night, it\'s annoying!'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Encore une réunion inutile ! Franchement, c\'est chiant à mourir. »',
+                        source: 'Comentário de colega de trabalho (expressando frustração com a rotina)',
+                        portugueseExplanation: 'Aqui, a expressão é usada para desabafar sobre uma reunião que é percebida como perda de tempo, indicando um alto nível de tédio e irritação. "Chiant à mourir" intensifica o sentimento.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "C\'est chiant !" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Você está tentando montar um móvel sueco e as instruções são péssimas. Como você expressaria sua frustração para um amigo, usando "C\'est chiant !" ?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                },
+                frenchExercise2: {
+                    question: 'Imaginez que você está preso(a) em um engarrafamento enorme e está atrasado(a) para um compromisso importante. Como você expressaria sua irritação com a situação, usando "C\'est chiant !" ?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                }
+            },
+            {
+                id: 'cest-galere',
+                mainExpression: 'C\'est galère ! — Que perrengue! / Que sufoco!',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Sê galér!"** (O "sê" é como "cê" em "você". O "galér" tem o "r" francês, raspado na garganta, e o "é" aberto como em "café".)',
+                scenario: {
+                    french: 'Vous racontez à un ami les difficultés que vous avez rencontrées pour obtenir un visa ou un document administratif complexe.',
+                    portuguese: 'Você está contando a um amigo as dificuldades que encontrou para obter um visto ou um documento administrativo complexo.',
+                    english: 'You\'re telling a friend about the difficulties you encountered getting a visa or a complex administrative document.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "C\'est galère." (C\'est - isso é; galère - galé, tipo de navio antigo com remadores forçados). Le mot "galère" a évolué pour désigner une situation difficile ou pénible.',
+                        portuguese: 'Literalmente: "Isso é galé". O termo "galère" (galé) era um tipo de navio antigo com remadores forçados. A palavra evoluiu para designar uma situação difícil ou penosa.',
+                        english: 'Literally: "It\'s galley." The word "galère" (galley) was an old type of ship with forced rowers. The word evolved to describe a difficult or painful situation.'
+                    },
+                    contextualMeaning: {
+                        french: 'Expression très familière pour décrire une situation difficile, compliquée, pénible, ou qui demande beaucoup d\'efforts et de patience. C\'est l\'équivalent de "Que perrengue!", "Que sufoco!", "É uma complicação!" en portugais.',
+                        portuguese: 'Expressão muito familiar para descrever uma situação difícil, complicada, penosa, ou que exige muito esforço e paciência. É o equivalente de "Que perrengue!", "Que sufoco!", "É uma complicação!" em português.',
+                        english: 'Very familiar expression to describe a difficult, complicated, tiresome situation, or one that requires a lot of effort and patience. It\'s the equivalent of "What a hassle!", "What a struggle!", "It\'s a nightmare!" in English.'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "ga" est comme dans "gare". Le "lère" se prononce avec le "r" français et le "è" ouvert.',
+                        portuguese: 'O "ga" é como em "gato". O "lère" se pronuncia com o "r" francês, raspado na garganta, e o "é" aberto como em "café".',
+                        english: '"Ga" is like in "garden". "Lère" is pronounced with the French guttural "r" and an open "eh" sound.'
+                    },
+                    rolePlay: {
+                        french: 'A: "Comment s\'est passé ton déménagement ?" B: "Oh là là, c\'était une galère ! Il y avait tellement de choses à faire."\n\nA: "Tu as réussi à réparer ta voiture ?" B: "Non, c\'est une galère, je crois que je vais l\'emmener au garage."',
+                        portuguese: 'A: "Como foi sua mudança?" B: "Ai, ai, foi um perrengue! Tinha tanta coisa para fazer."\n\nA: "Você conseguiu consertar seu carro?" B: "Não, é um sufoco, acho que vou levá-lo à oficina."',
+                        english: 'A: "How was your move?" B: "Oh my, it was a nightmare! There was so much to do."\n\nA: "Did you manage to fix your car?" B: "No, it\'s a struggle, I think I\'ll take it to the garage."'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Exprime un sentiment d\'épuisement, de frustration ou de découragement face à une tâche ardue. C\'est un moyen de partager la difficulté d\'une expérience.',
+                        portuguese: 'Expressa um sentimento de exaustão, frustração ou desânimo diante de uma tarefa árdua. É uma forma de compartilhar a dificuldade de uma experiência.',
+                        english: 'Expresses a feeling of exhaustion, frustration, or discouragement in the face of an arduous task. It\'s a way to share the difficulty of an experience.'
+                    },
+                    highlightedWords: {
+                        french: 'Galère (dificuldade/perrengue), C\'est (isso é)',
+                        portuguese: 'Galère (dificuldade/perrengue), C\'est (isso é)',
+                        english: 'Galère (difficulty/hassle), C\'est (it is)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Trouver un logement à Paris, c\'est une vraie galère.',
+                            'Apprendre le chinois, c\'est une galère, mais c\'est passionnant.',
+                            'Monter ce meuble sans notice, c\'est la galère !'
+                        ],
+                        portuguese: [
+                            'Encontrar moradia em Paris, é um verdadeiro perrengue.',
+                            'Aprender chinês, é um sufoco, mas é fascinante.',
+                            'Montar este móvel sem manual, é um perrengue!'
+                        ],
+                        english: [
+                            'Finding accommodation in Paris, it\'s a real hassle.',
+                            'Learning Chinese, it\'s a struggle, but it\'s fascinating.',
+                            'Assembling this furniture without instructions, it\'s a nightmare!'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Les démarches administratives en France, c\'est une vraie galère quand on ne connaît pas. »',
+                        source: 'Comentário de expatriado em fórum online',
+                        portugueseExplanation: 'Esta citação de um expatriado ilustra perfeitamente o uso de "galère" para descrever a burocracia francesa, que pode ser muito complicada para quem não está acostumado. É um desabafo comum.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "C\'est galère !" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Você está tentando aprender a tocar um instrumento musical novo e está achando muito difícil. Como você descreveria essa experiência para um amigo francês, usando "C\'est galère !" ?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                },
+                frenchExercise2: {
+                    question: 'Seu amigo(a) te pergunta como foi a sua viagem de volta para casa, que incluiu vários atrasos e problemas. Como você resumiria a experiência usando "C\'est galère !" ?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                }
+            },
+            {
+                id: 'cest-pas-donne',
+                mainExpression: 'C\'est pas donné ! — Não é barato! / É caro!',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Sê pá donê!"** (O "sê" é como "cê" em "você". O "pá" é o "pas" informal. O "donê" tem o "o" fechado e o "ê" como em "você".)',
+                scenario: {
+                    french: 'Vous êtes en train de regarder les prix d\'un appartement à Paris avec un ami, et vous trouvez que c\'est très cher.',
+                    portuguese: 'Você está olhando os preços de um apartamento em Paris com um amigo, e você acha que é muito caro.',
+                    english: 'You\'re looking at apartment prices in Paris with a friend, and you find it very expensive.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Ce n\'est pas donné." (Ce - isso; n\'est pas - não é; donné - dado). L\'idée est que o preço não é "dado" de graça, ou seja, é caro.',
+                        portuguese: 'Literalmente: "Isso não é dado". A ideia é que o preço não é "dado" de graça, ou seja, é caro.',
+                        english: 'Literally: "It is not given." The idea is that the price is not "given" for free, meaning it\'s expensive.'
+                    },
+                    contextualMeaning: {
+                        french: 'Expression familière pour indiquer que quelque chose est cher, coûteux. C\'est une manière indirecte et un peu euphémique de dire "C\'est cher". En portugais, seria "Não é barato!", "É caro!", "É salgado!".',
+                        portuguese: 'Expressão familiar para indicar que algo é caro, custoso. É uma maneira indireta e um pouco eufemística de dizer "É caro". Em português, seria "Não é barato!", "É caro!", "É salgado!".',
+                        english: 'Familiar expression to indicate that something is expensive, costly. It\'s an indirect and somewhat euphemistic way of saying "It\'s expensive". In English, it would be "It\'s not cheap!", "It\'s expensive!", "It costs an arm and a leg!".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "pas" est souvent réduit à "pa". Le "donné" a le "o" fermé et le "é" comme dans "café".',
+                        portuguese: 'O "pas" é frequentemente reduzido a "pá". O "donné" tem o "o" fechado e o "ê" como em "café".',
+                        english: '"Pas" is often reduced to "pa". "Donné" has a closed "o" sound and an "eh" sound as in "café".'
+                    },
+                    rolePlay: {
+                        french: 'A: "J\'ai vu une super belle veste, mais c\'est pas donné !" B: "Ah oui, je m\'en doute."\n\nA: "Tu as acheté des billets pour le concert ?" B: "Oui, mais c\'est pas donné du tout cette année."',
+                        portuguese: 'A: "Vi uma jaqueta super bonita, mas não é barata!" B: "Ah sim, imagino."\n\nA: "Você comprou ingressos para o show?" B: "Sim, mas não é nada barato este ano."',
+                        english: 'A: "I saw a really nice jacket, but it\'s not cheap!" B: "Oh yes, I can imagine."\n\nA: "Did you buy tickets for the concert?" B: "Yes, but it\'s not cheap at all this year."'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Exprime une prise de conscience du coût élevé de quelque chose, souvent avec une pointe de regret ou de surprise, mais sans nécessairement se plaindre.',
+                        portuguese: 'Expressa uma tomada de consciência do custo elevado de algo, muitas vezes com um toque de arrependimento ou surpresa, mas sem necessariamente reclamar.',
+                        english: 'Expresses an awareness of the high cost of something, often with a hint of regret or surprise, but without necessarily complaining.'
+                    },
+                    highlightedWords: {
+                        french: 'Donné (dado), Pas (não)',
+                        portuguese: 'Donné (dado), Pas (não)',
+                        english: 'Donné (given), Pas (not)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Les fruits de mer frais, c\'est pas donné ici.',
+                            'Pour un bon vin, c\'est pas donné, mais ça vaut le coup.',
+                            'Faire des études à l\'étranger, c\'est pas donné à tout le monde.'
+                        ],
+                        portuguese: [
+                            'Frutos do mar frescos, não é barato aqui.',
+                            'Para um bom vinho, não é barato, mas vale a pena.',
+                            'Estudar no exterior, não é para qualquer um (não é dado a todo mundo).'
+                        ],
+                        english: [
+                            'Fresh seafood, it\'s not cheap here.',
+                            'For a good wine, it\'s not cheap, but it\'s worth it.',
+                            'Studying abroad, it\'s not for everyone (it\'s not given to everyone).'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Voyager en première classe, c\'est pas donné, mais le confort est incomparable. »',
+                        source: 'Comentário em fórum de viagens de luxo',
+                        portugueseExplanation: 'Neste contexto, a expressão é usada para reconhecer que viajar em primeira classe é caro, mas justificar o custo pelo conforto superior. É uma forma de ponderar o valor versus o preço.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "C\'est pas donné !" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Você está em uma loja de eletrônicos e vê o último modelo de smartphone. Você acha o preço muito alto. Como você comentaria sobre o preço para um amigo, usando "C\'est pas donné !" ?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                },
+                frenchExercise2: {
+                    question: 'Seu amigo(a) está pensando em comprar um carro novo e te pergunta sobre os preços. Você sabe que os carros novos estão muito caros. Como você expressaria essa realidade usando "C\'est pas donné !" ?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                }
+            },
+            {
+                id: 'cest-pas-faux',
+                mainExpression: 'C\'est pas faux ! — Não é mentira! / É verdade! / Faz sentido!',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Sê pá fô!"** (O "sê" é como "cê" em "você". O "pá" é o "pas" informal. O "fô" tem o "ô" fechado como em "vovô".)',
+                scenario: {
+                    french: 'Quelqu\'un fait une remarque pertinente ou une observation que vous n\'aviez pas considérée, et vous êtes d\'accord.',
+                    portuguese: 'Alguém faz uma observação pertinente ou uma constatação que você não tinha considerado, e você concorda.',
+                    english: 'Someone makes a pertinent remark or an observation you hadn\'t considered, and you agree.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Ce n\'est pas faux." (Ce - isso; n\'est pas - não é; faux - falso/errado). La forme "C\'est pas faux" est la version orale et informelle.',
+                        portuguese: 'Literalmente: "Isso não é falso". A forma "C\'est pas faux" é a versão oral e informal.',
+                        english: 'Literally: "It is not false." The form "C\'est pas faux" is the oral and informal version.'
+                    },
+                    contextualMeaning: {
+                        french: 'Expression familière pour exprimer son accord avec une affirmation, souvent avec une nuance de reconnaissance que l\'on n\'y avait pas pensé soi-même, ou que c\'est une vérité un peu évidente mais bien formulée. Peut être légèrement ironique. En portugais, seria "Não é mentira!", "É verdade!", "Faz sentido!", "Pois é!".',
+                        portuguese: 'Expressão familiar para expressar concordância com uma afirmação, muitas vezes com uma nuance de reconhecimento de que você mesmo não tinha pensado nisso, ou que é uma verdade um pouco óbvia, mas bem formulada. Pode ser ligeiramente irônica. Em português, seria "Não é mentira!", "É verdade!", "Faz sentido!", "Pois é!".',
+                        english: 'Familiar expression to express agreement with a statement, often with a nuance of acknowledging that one hadn\'t thought of it oneself, or that it\'s a somewhat obvious but well-phrased truth. Can be slightly ironic. In English, it would be "That\'s not wrong!", "That\'s true!", "Makes sense!", "Indeed!".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "pas" est souvent réduit à "pa". Le "faux" se prononce avec le "o" fermé et le "x" est muet.',
+                        portuguese: 'O "pas" é frequentemente reduzido a "pá". O "faux" se pronuncia com o "ô" fechado (como em "vovô") e o "x" é mudo.',
+                        english: '"Pas" is often reduced to "pa". "Faux" is pronounced with a closed "o" sound and the "x" is silent.'
+                    },
+                    rolePlay: {
+                        french: 'A: "Il pleut toujours quand on prévoit un pique-nique." B: "C\'est pas faux !" \n\nA: "Travailler à la maison, c\'est bien, mais on travaille plus d\'heures." B: "C\'est pas faux, j\'y avais pas pensé."',
+                        portuguese: 'A: "Sempre chove quando a gente planeja um piquenique." B: "Não é mentira!" \n\nA: "Trabalhar em casa é bom, mas a gente trabalha mais horas." B: "É verdade, eu não tinha pensado nisso."',
+                        english: 'A: "It always rains when we plan a picnic." B: "That\'s true!" \n\nA: "Working from home is good, but you work more hours." B: "That\'s not wrong, I hadn\'t thought of that."'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Cette expression montre une reconnaissance de la validité d\'un argument ou d\'une observation, même si elle peut être dite avec un léger sourire ou une pointe d\'humour.',
+                        portuguese: 'Essa expressão mostra um reconhecimento da validade de um argumento ou de uma observação, mesmo que possa ser dita com um leve sorriso ou um toque de humor.',
+                        english: 'This expression shows an acknowledgment of the validity of an argument or observation, even if it can be said with a slight smile or a hint of humor.'
+                    },
+                    highlightedWords: {
+                        french: 'Faux (falso/errado), Pas (não)',
+                        portuguese: 'Faux (falso/errado), Pas (não)',
+                        english: 'Faux (false/wrong), Pas (not)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Les Parisiens sont toujours pressés. C\'est pas faux.',
+                            'Il faut se lever tôt pour profiter de la journée. C\'est pas faux !',
+                            'Le café est meilleur quand il est fait maison. C\'est pas faux.'
+                        ],
+                        portuguese: [
+                            'Os parisienses estão sempre com pressa. Não é mentira.',
+                            'É preciso levantar cedo para aproveitar o dia. É verdade!',
+                            'O café é melhor quando é feito em casa. Faz sentido.'
+                        ],
+                        english: [
+                            'Parisians are always in a hurry. That\'s true.',
+                            'You have to get up early to enjoy the day. That\'s not wrong!',
+                            'Coffee is better when it\'s homemade. Makes sense.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Paris est une ville chère, mais tellement belle. — C\'est pas faux ! »',
+                        source: 'Guia de viagem online (comentário de leitor)',
+                        portugueseExplanation: 'Neste exemplo, "C\'est pas faux !" é usado para concordar com a observação de que Paris é cara, mas compensa pela beleza. É uma forma de validar a percepção de outra pessoa.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "C\'est pas faux !" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Seu amigo(a) te diz: "A melhor maneira de aprender francês é praticar todos os dias." Como você expressaria sua total concordância com essa afirmação, usando "C\'est pas faux !" ?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                },
+                frenchExercise2: {
+                    question: 'Você está discutindo com um colega sobre a importância de fazer pausas durante o trabalho. Ele/ela diz: "Fazer pequenas pausas aumenta a produtividade." Como você responderia, indicando que essa observação é muito pertinente e que você concorda plenamente?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                }
+            },
+            {
+                id: 'ce-nest-pas-la-mer-a-boire',
+                mainExpression: 'Ce n\'est pas la mer à boire — Não é um bicho de sete cabeças / Não é o fim do mundo',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Sê nê pá la mer á boár"** (O "sê nê pá" é a negação informal. O "mer" é como "mêr" em "mês", com o "r" francês. O "boár" tem o "oá" como em "boa".)',
+                scenario: {
+                    french: 'Un ami est stressé par une tâche qui lui semble énorme, et vous essayez de le rassurer en minimisant la difficulté.',
+                    portuguese: 'Um amigo está estressado com uma tarefa que lhe parece enorme, e você tenta tranquilizá-lo minimizando a dificuldade.',
+                    english: 'A friend is stressed about a task that seems huge to them, and you try to reassure them by downplaying the difficulty.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Ce n\'est pas la mer à boire." (Ce - isso; n\'est pas - não é; la mer - o mar; à boire - para beber). L\'idée est que a tarefa não é tão impossível quanto beber todo o mar.',
+                        portuguese: 'Literalmente: "Não é o mar para beber". A ideia é que a tarefa não é tão impossível quanto beber todo o mar.',
+                        english: 'Literally: "It\'s not the sea to drink." The idea is that the task is not as impossible as drinking the entire sea.'
+                    },
+                    contextualMeaning: {
+                        french: 'Expression idiomatique pour dire que quelque chose n\'est pas si difficile, compliqué ou grave qu\'il n\'y paraît. C\'est une façon de rassurer quelqu\'un. En portugais, seria "Não é um bicho de sete cabeças", "Não é o fim do mundo", "Não é para tanto".',
+                        portuguese: 'Expressão idiomática para dizer que algo não é tão difícil, complicado ou grave quanto parece. É uma forma de tranquilizar alguém. Em português, seria "Não é um bicho de sete cabeças", "Não é o fim do mundo", "Não é para tanto".',
+                        english: 'Idiomatic expression meaning something is not as difficult, complicated, or serious as it seems. It\'s a way to reassure someone. In English, it would be "It\'s not rocket science", "It\'s not the end of the world", "It\'s not a big deal".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "ne...pas" est souvent réduit à "pa". Le "mer" a le "e" ouvert et le "r" français. Le "boire" a le "oi" comme "wa" en anglais.',
+                        portuguese: 'O "ne...pas" é frequentemente reduzido a "pá". O "mer" tem o "e" aberto e o "r" francês, raspado na garganta. O "boire" tem o "oi" como "oá" em "boa".',
+                        english: 'The "ne...pas" is often reduced to "pa". "Mer" has an open "e" sound and the French guttural "r". "Boire" has the "wa" sound as in "water".'
+                    },
+                    rolePlay: {
+                        french: 'A: "Je dois préparer cette présentation pour demain, c\'est énorme !" B: "Allez, ce n\'est pas la mer à boire, tu vas y arriver."\n\nA: "J\'ai peur de rater mon examen." B: "Ne t\'inquiète pas, ce n\'est pas la mer à boire, tu as bien étudié."',
+                        portuguese: 'A: "Tenho que preparar esta apresentação para amanhã, é enorme!" B: "Vamos lá, não é um bicho de sete cabeças, você vai conseguir."\n\nA: "Tenho medo de reprovar no meu exame." B: "Não se preocupe, não é o fim do mundo, você estudou bem."',
+                        english: 'A: "I have to prepare this presentation for tomorrow, it\'s huge!" B: "Come on, it\'s not rocket science, you\'ll manage."\n\nA: "I\'m afraid of failing my exam." B: "Don\'t worry, it\'s not the end of the world, you studied well."'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Cette expression vise à dédramatiser une situation, à encourager et à montrer que l\'on a confiance en la capacité de l\'autre à surmonter l\'obstacle.',
+                        portuguese: 'Essa expressão visa desdramatizar uma situação, encorajar e mostrar que se tem confiança na capacidade do outro de superar o obstáculo.',
+                        english: 'This expression aims to downplay a situation, to encourage, and to show confidence in the other person\'s ability to overcome the obstacle.'
+                    },
+                    highlightedWords: {
+                        french: 'Mer (mar), Boire (beber), Pas (não)',
+                        portuguese: 'Mer (mar), Boire (beber), Pas (não)',
+                        english: 'Mer (sea), Boire (to drink), Pas (not)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Faire la vaisselle après le dîner, ce n\'est pas la mer à boire.',
+                            'Apprendre quelques mots de français pour le voyage, ce n\'est pas la mer à boire.',
+                            'Changer une ampoule, ce n\'est pas la mer à boire.'
+                        ],
+                        portuguese: [
+                            'Lavar a louça depois do jantar, não é um bicho de sete cabeças.',
+                            'Aprender algumas palavras de francês para a viagem, não é o fim do mundo.',
+                            'Trocar uma lâmpada, não é um bicho de sete cabeças.'
+                        ],
+                        english: [
+                            'Doing the dishes after dinner, it\'s not rocket science.',
+                            'Learning a few French words for the trip, it\'s not the end of the world.',
+                            'Changing a light bulb, it\'s not rocket science.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Un examen, c\'est stressant, mais ce n\'est pas la mer à boire. Concentrez-vous et tout ira bien. »',
+                        source: 'Conselho de professor a alunos (em palestra motivacional)',
+                        portugueseExplanation: 'Neste contexto, o professor usa a expressão para acalmar os alunos antes de um exame, enfatizando que, embora seja um desafio, não é algo insuperável. É uma mensagem de encorajamento.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "Ce n\'est pas la mer à boire" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Seu amigo(a) está preocupado(a) com a organização de uma pequena festa de aniversário. Como você o/a tranquilizaria, dizendo que não é algo tão complicado?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                },
+                frenchExercise2: {
+                    question: 'Você precisa fazer um relatório simples para o trabalho e está procrastinando porque acha que é muito difícil. Como você se encorajaria, dizendo a si mesmo(a) que "não é um bicho de sete cabeças" ?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                }
+            },
+            {
+                id: 'avoir-le-seum',
+                mainExpression: 'Avoir le seum — Estar com raiva / Estar puto(a) / Estar frustrado(a)',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Avuár le seum"** (O "avuár" é como "avoir". O "le" é como "lê". O "seum" é um som nasal, como "sã" em "santo", mas com o "eu" francês, bico e língua para frente.)',
+                scenario: {
+                    french: 'Votre équipe de football préférée vient de perdre un match important à la dernière minute, et vous êtes très déçu(e) et en colère.',
+                    portuguese: 'Seu time de futebol favorito acabou de perder um jogo importante no último minuto, e você está muito decepcionado(a) e com raiva.',
+                    english: 'Your favorite football team just lost an important match at the last minute, and you\'re very disappointed and angry.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Avoir le seum." (Avoir - ter; le seum - gíria d\'origine arabe, signifiant "venin" ou "poison"). L\'idée est d\'avoir un sentiment amer ou de la rage.',
+                        portuguese: 'Literalmente: "Ter o veneno". "Seum" é uma gíria de origem árabe que significa "veneno" ou "poção". A ideia é ter um sentimento amargo ou de raiva.',
+                        english: 'Literally: "To have the venom." "Seum" is slang of Arabic origin, meaning "venom" or "poison". The idea is to have a bitter feeling or rage.'
+                    },
+                    contextualMeaning: {
+                        french: 'Expression très familière et jeune pour exprimer une grande déception, de la rage, de la frustration ou de la colère. C\'est plus fort que "être déçu". En portugais, seria "Estar com raiva", "Estar puto(a)", "Estar frustrado(a)", "Estar bolado(a)".',
+                        portuguese: 'Expressão muito familiar e jovem para expressar uma grande decepção, raiva, frustração ou fúria. É mais forte que "estar decepcionado". Em português, seria "Estar com raiva", "Estar puto(a)", "Estar frustrado(a)", "Estar bolado(a)".',
+                        english: 'Very familiar and youth slang expression to convey great disappointment, rage, frustration, or anger. It\'s stronger than "to be disappointed". In English, it would be "To be pissed off", "To be gutted", "To be fuming".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "eu" de "seum" est un son nasal spécifique au français, comme le "un" de "brun", mais avec les lèvres arrondies. Le "m" final est à peine prononcé.',
+                        portuguese: 'O "eu" de "seum" é um som nasal específico do francês, como o "un" de "brun", mas com os lábios arredondados. O "m" final é quase mudo.',
+                        english: 'The "eu" in "seum" is a specific French nasal sound, like the "un" in "brun", but with rounded lips. The final "m" is barely pronounced.'
+                    },
+                    rolePlay: {
+                        french: 'A: "On a perdu le match 2 à 1 à la dernière minute !" B: "Oh non, j\'ai trop le seum !" \n\nA: "Mon vol a été annulé." B: "Ah, tu dois avoir le seum !"',
+                        portuguese: 'A: "Perdemos o jogo de 2 a 1 no último minuto!" B: "Ah não, estou com muita raiva!" \n\nA: "Meu voo foi cancelado." B: "Ah, você deve estar puto(a)!"',
+                        english: 'A: "We lost the match 2-1 in the last minute!" B: "Oh no, I\'m so gutted!" \n\nA: "My flight was cancelled." B: "Ah, you must be pissed off!"'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Exprime une émotion forte et négative, souvent liée à une injustice perçue ou à un événement frustrant. C\'est un cri du cœur informel.',
+                        portuguese: 'Expressa uma emoção forte e negativa, muitas vezes ligada a uma injustiça percebida ou a um evento frustrante. É um grito do coração informal.',
+                        english: 'Expresses a strong and negative emotion, often related to a perceived injustice or a frustrating event. It\'s an informal cry from the heart.'
+                    },
+                    highlightedWords: {
+                        french: 'Seum (raiva/frustração), Avoir (ter)',
+                        portuguese: 'Seum (raiva/frustração), Avoir (ter)',
+                        english: 'Seum (anger/frustration), Avoir (to have)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'J\'ai raté mon bus, j\'ai le seum.',
+                            'Ils ont annulé mon concert préféré, j\'ai trop le seum !',
+                            'Il a triché et il a gagné, j\'ai le seum.'
+                        ],
+                        portuguese: [
+                            'Perdi meu ônibus, estou com raiva.',
+                            'Eles cancelaram meu show favorito, estou com muita raiva!',
+                            'Ele trapaceou e ganhou, estou puto.'
+                        ],
+                        english: [
+                            'I missed my bus, I\'m pissed off.',
+                            'They cancelled my favorite concert, I\'m so gutted!',
+                            'He cheated and won, I\'m fuming.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Mon équipe a perdu en finale, j\'ai le seum à mort ! »',
+                        source: 'Comentário de fã em redes sociais (após derrota em evento esportivo)',
+                        portugueseExplanation: 'Esta citação de um fã de esportes mostra a intensidade da frustração e raiva após a derrota do time na final. "À mort" intensifica ainda mais o sentimento de "seum", significando "com muita raiva".'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "Avoir le seum" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Você passou horas trabalhando em um projeto e, de repente, seu computador trava e você perde tudo. Como você expressaria sua raiva e frustração usando "Avoir le seum" ?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                },
+                frenchExercise2: {
+                    question: 'Seu amigo(a) te conta que perdeu o último ingresso para um show muito esperado. Como você expressaria empatia pela frustração dele/dela, usando "Avoir le seum" ?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                }
+            },
+            {
+                id: 'etre-au-taquet',
+                mainExpression: 'Être au taquet — Estar a todo vapor / Estar no limite / Estar super motivado(a)',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Êtr ô také"** (O "êtr" é como "être". O "ô" é como "ô" em "vovô". O "také" tem o "t" forte e o "é" como em "café".)',
+                scenario: {
+                    french: 'Vous avez une date limite importante pour un projet et vous travaillez très dur pour le terminer à temps.',
+                    portuguese: 'Você tem um prazo importante para um projeto e está trabalhando muito duro para terminá-lo a tempo.',
+                    english: 'You have an important deadline for a project and you\'re working very hard to finish it on time.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Être au taquet." (Être - ser/estar; au - no/ao; taquet - peça que bloque un objet, ou le cran maximum d\'un accélérateur). L\'idée est d\'être à la limite maximale de l\'effort ou de la vitesse.',
+                        portuguese: 'Literalmente: "Estar no taquet". "Taquet" é uma peça que bloqueia um objeto, ou o ponto máximo de um acelerador. A ideia é estar no limite máximo do esforço ou da velocidade.',
+                        english: 'Literally: "To be at the cleat/stop." "Taquet" is a piece that blocks an object, or the maximum notch of an accelerator. The idea is to be at the maximum limit of effort or speed.'
+                    },
+                    contextualMeaning: {
+                        french: 'Expression très familière pour dire que l\'on est à fond dans quelque chose, très motivé(e), très concentré(e), ou que l\'on travaille à plein régime. Peut aussi signifier être à la limite de ses capacités. En portugais, seria "Estar a todo vapor", "Estar no limite", "Estar super motivado(a)", "Estar pilhado(a)".',
+                        portuguese: 'Expressão muito familiar para dizer que você está totalmente focado(a) em algo, muito motivado(a), muito concentrado(a), ou que está trabalhando a todo vapor. Também pode significar estar no limite de suas capacidades. Em português, seria "Estar a todo vapor", "Estar no limite", "Estar super motivado(a)", "Estar pilhado(a)".',
+                        english: 'Very familiar expression meaning to be fully committed to something, very motivated, very focused, or working at full capacity. Can also mean to be at one\'s limit. In English, it would be "To be all in", "To be on it", "To be super motivated", "To be flat out".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "au" se prononce comme "o" fermé. Le "taquet" a le "t" fort et le "et" comme "é" de "café".',
+                        portuguese: 'O "au" se pronuncia como "ô" fechado (como em "vovô"). O "taquet" tem o "t" forte e o "et" como "é" em "café".',
+                        english: '"Au" is pronounced like a closed "o" sound. "Taquet" has a strong "t" and the "eh" sound as in "café".'
+                    },
+                    rolePlay: {
+                        french: 'A: "Comment ça va le travail ?" B: "Je suis au taquet, j\'ai une grosse deadline !" \n\nA: "Tu es prêt pour le marathon ?" B: "Oui, je suis au taquet, j\'ai bien entraîné."',
+                        portuguese: 'A: "Como vai o trabalho?" B: "Estou a todo vapor, tenho um prazo importante!" \n\nA: "Você está pronto para a maratona?" B: "Sim, estou super motivado, treinei bem."',
+                        english: 'A: "How\'s work going?" B: "I\'m flat out, I have a big deadline!" \n\nA: "Are you ready for the marathon?" B: "Yes, I\'m all in, I\'ve trained well."'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Exprime une grande énergie, une détermination et un engagement intense envers une tâche ou un objectif. Peut aussi impliquer une certaine pression.',
+                        portuguese: 'Expressa uma grande energia, determinação e um engajamento intenso em relação a uma tarefa ou objetivo. Também pode implicar uma certa pressão.',
+                        english: 'Expresses great energy, determination, and intense commitment to a task or goal. Can also imply a certain pressure.'
+                    },
+                    highlightedWords: {
+                        french: 'Taquet (limite/máximo), Être (ser/estar)',
+                        portuguese: 'Taquet (limite/máximo), Être (ser/estar)',
+                        english: 'Taquet (limit/maximum), Être (to be)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Pour les examens, il faut être au taquet.',
+                            'L\'équipe est au taquet pour le lancement du produit.',
+                            'Je suis au taquet depuis ce matin, j\'ai à peine eu le temps de manger.'
+                        ],
+                        portuguese: [
+                            'Para os exames, é preciso estar a todo vapor.',
+                            'A equipe está a todo vapor para o lançamento do produto.',
+                            'Estou no limite desde esta manhã, mal tive tempo de comer.'
+                        ],
+                        english: [
+                            'For exams, you have to be on it.',
+                            'The team is flat out for the product launch.',
+                            'I\'ve been flat out since this morning, I barely had time to eat.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« On est au taquet pour les révisions du bac, pas le temps de traîner ! »',
+                        source: 'Estudante em documentário (sobre preparação para exames importantes)',
+                        portugueseExplanation: 'Esta citação de um estudante mostra o uso de "être au taquet" para descrever a intensidade dos estudos para o "bac" (exame de conclusão do ensino médio na França), indicando que estão trabalhando com máxima dedicação e sem tempo a perder.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "Être au taquet" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Você tem um grande projeto no trabalho com um prazo apertado. Como você descreveria seu estado de espírito e nível de trabalho para um colega, usando "Être au taquet" ?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                },
+                frenchExercise2: {
+                    question: 'Seu amigo(a) te pergunta se você está pronto(a) para a corrida de bicicleta do próximo fim de semana. Você treinou muito e está super motivado(a). Como você responderia, usando "Être au taquet" ?',
+                    placeholder: 'Écrivez sua resposta aqui...'
+                }
+            },
+            {
+                id: 'avoir-la-peche',
+                mainExpression: 'Avoir la pêche — Estar com a corda toda / Estar cheio(a) de energia',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Avuár la pex"** (O "avuár" é como "avoir". O "la" é como "lá". O "pex" tem o "p" forte e o "x" como em "xícara".)',
+                scenario: {
+                    french: 'Vous vous réveillez un matin après une bonne nuit de sommeil, plein(e) d\'énergie et d\'enthousiasme pour la journée.',
+                    portuguese: 'Você acorda uma manhã depois de uma boa noite de sono, cheio(a) de energia e entusiasmo para o dia.',
+                    english: 'You wake up one morning after a good night\'s sleep, full of energy and enthusiasm for the day.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Avoir la pêche." (Avoir - ter; la pêche - o pêssego ou a pesca). A origem da expressão é incerta, mas pode vir da vitalidade do pêssego ou da energia necessária para a pesca.',
+                        portuguese: 'Literalmente: "Ter o pêssego" ou "Ter a pesca". A origem da expressão é incerta, mas pode vir da vitalidade do pêssego ou da energia necessária para a pesca.',
+                        english: 'Literally: "To have the peach" or "To have the fishing." The origin of the expression is uncertain, but it may come from the vitality of the peach or the energy required for fishing.'
+                    },
+                    contextualMeaning: {
+                        french: 'Expression très familière pour dire que l\'on est en pleine forme, plein(e) d\'énergie, dynamique et de bonne humeur. C\'est l\'équivalent de "Estar com a corda toda", "Estar cheio(a) de energia", "Estar animado(a)" en portugais.',
+                        portuguese: 'Expressão muito familiar para dizer que você está em ótima forma, cheio(a) de energia, dinâmico(a) e de bom humor. É o equivalente de "Estar com a corda toda", "Estar cheio(a) de energia", "Estar animado(a)" em português.',
+                        english: 'Very familiar expression meaning to be in great shape, full of energy, dynamic, and in a good mood. In English, it would be "To be full of beans", "To be buzzing", "To be in high spirits".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "pêche" se prononce avec le "p" fort et le "ê" ouvert, suivi du son "ch" comme dans "chat".',
+                        portuguese: 'O "pêche" se pronuncia com o "p" forte e o "ê" aberto, seguido do som "ch" como "x" em "xícara".',
+                        english: '"Pêche" is pronounced with a strong "p" and an open "eh" sound, followed by the "sh" sound as in "shoe".'
+                    },
+                    rolePlay: {
+                        french: 'A: "Comment ça va ce matin ?" B: "Super ! J\'ai la pêche aujourd\'hui !" \n\nA: "Tu as l\'air en pleine forme !" B: "Oui, j\'ai bien dormi, j\'ai la pêche !"',
+                        portuguese: 'A: "Como você está esta manhã?" B: "Ótimo! Estou com a corda toda hoje!" \n\nA: "Você parece estar em ótima forma!" B: "Sim, dormi bem, estou cheio(a) de energia!"',
+                        english: 'A: "How are you this morning?" B: "Great! I\'m full of beans today!" \n\nA: "You look great!" B: "Yes, I slept well, I\'m buzzing!"'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Exprime un état de bien-être physique et mental, d\'optimisme et de vitalité. C\'est une manière positive de décrire son humeur.',
+                        portuguese: 'Expressa um estado de bem-estar físico e mental, de otimismo e vitalidade. É uma maneira positiva de descrever seu humor.',
+                        english: 'Expresses a state of physical and mental well-being, optimism, and vitality. It\'s a positive way to describe one\'s mood.'
+                    },
+                    highlightedWords: {
+                        french: 'Pêche (pêssego/pesca), Avoir (ter)',
+                        portuguese: 'Pêche (pêssego/pesca), Avoir (ter)',
+                        english: 'Pêche (peach/fishing), Avoir (to have)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Après mes vacances, j\'ai vraiment la pêche !',
+                            'Il a toujours la pêche, c\'est incroyable son énergie.',
+                            'Si tu as la pêche, on pourrait aller courir.'
+                        ],
+                        portuguese: [
+                            'Depois das minhas férias, estou realmente com a corda toda!',
+                            'Ele está sempre cheio de energia, é incrível a energia dele.',
+                            'Se você estiver com a corda toda, poderíamos ir correr.'
+                        ],
+                        english: [
+                            'After my vacation, I\'m really full of beans!',
+                            'He\'s always buzzing, his energy is incredible.',
+                            'If you\'re feeling energetic, we could go for a run.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Bonjour à tous ! Aujourd\'hui, j\'ai la pêche et je suis prêt à conquérir le monde ! »',
+                        source: 'Influenciador digital em vídeo motivacional',
+                        portugueseExplanation: 'Neste vídeo motivacional, o influenciador usa "avoir la pêche" para transmitir otimismo e energia aos seus seguidores, mostrando que está pronto para enfrentar o dia com entusiasmo. É um uso comum para inspirar e compartilhar um bom humor.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "Avoir la pêche" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Você acabou de ter uma ótima noite de sono e se sente cheio(a) de energia. Como você descreveria seu estado de espírito para um amigo francês pela manhã?',
+                    placeholder: 'Écrivez votre réponse ici...'
+                },
+                frenchExercise2: {
+                    question: 'Seu amigo(a) te pergunta como você consegue ter tanta energia para fazer tantas atividades. Como você explicaria que, apesar da rotina, você sempre tenta "estar com a corda toda" ?',
+                    placeholder: 'Écrivez sua resposta aqui...'
+                }
+            },
+            {
+                id: 'etre-dans-la-lune',
+                mainExpression: 'Être dans la lune — Estar no mundo da lua / Estar distraído(a)',
+                brazilianPronunciationGuide: 'Pronuncia-se: **"Êtr dan la lún"** (O "êtr" é como "être". O "dan" é nasal, como em "dança". O "la" é como "lá". O "lún" tem o "u" francês, bico e língua para frente, e o "n" nasal.)',
+                scenario: {
+                    french: 'Votre professeur vous pose une question en classe, mais vous étiez en train de rêvasser et n\'avez pas entendu.',
+                    portuguese: 'Seu professor te faz uma pergunta na aula, mas você estava divagando e não ouviu.',
+                    english: 'Your teacher asks you a question in class, but you were daydreaming and didn\'t hear.'
+                },
+                pedagogicalPoints: {
+                    literalTranslation: {
+                        french: 'Littéralement : "Être dans la lune." (Être - ser/estar; dans - em; la lune - a lua). A ideia é estar com a cabeça em outro lugar, como se estivesse na lua.',
+                        portuguese: 'Literalmente: "Estar na lua". A ideia é estar com a cabeça em outro lugar, como se estivesse na lua.',
+                        english: 'Literally: "To be in the moon." The idea is to have one\'s head elsewhere, as if on the moon.'
+                    },
+                    contextualMeaning: {
+                        french: 'Expression familière pour décrire quelqu\'un qui est distrait(e), rêveur(euse), inattentif(ve) ou qui a l\'esprit ailleurs. C\'est l\'équivalent de "Estar no mundo da lua", "Estar distraído(a)", "Estar avoado(a)" en portugais.',
+                        portuguese: 'Expressão familiar para descrever alguém que está distraído(a), sonhador(a), desatento(a) ou que tem a mente em outro lugar. É o equivalente de "Estar no mundo da lua", "Estar distraído(a)", "Estar avoado(a)" em português.',
+                        english: 'Familiar expression to describe someone who is distracted, dreamy, inattentive, or whose mind is elsewhere. In English, it would be "To be daydreaming", "To be spaced out", "To have one\'s head in the clouds".'
+                    },
+                    pronunciationTips: {
+                        french: 'Le "dans" est un son nasal. Le "lune" a le "u" français (comme "u" em "tu") et le "n" nasal.',
+                        portuguese: 'O "dans" é um som nasal, como "dan" em "dança". O "lune" tem o "u" francês (bico e língua para frente) e o "n" nasal, como em "lã".',
+                        english: '"Dans" is a nasal sound. "Lune" has the French "u" sound (like "oo" in "moon" but with rounded lips) and a nasal "n".'
+                    },
+                    rolePlay: {
+                        french: 'A: "Tu m\'écoutes ? Tu es dans la lune aujourd\'hui !" B: "Désolé, je pensais à autre chose."\n\nA: "Il a oublié son rendez-vous, il est vraiment dans la lune en ce moment."',
+                        portuguese: 'A: "Você está me ouvindo? Você está no mundo da lua hoje!" B: "Desculpe, eu estava pensando em outra coisa."\n\nA: "Ele esqueceu o compromisso, ele está realmente no mundo da lua ultimamente."',
+                        english: 'A: "Are you listening to me? You\'re spaced out today!" B: "Sorry, I was thinking about something else."\n\nA: "He forgot his appointment, he\'s really got his head in the clouds lately."'
+                    },
+                    psychologicalSubtext: {
+                        french: 'Décrit un état mental où l\'attention n\'est pas focalisée sur le présent, souvent par rêverie, ennui ou préoccupation. Peut être perçu comme charmant ou comme un manque de sérieux.',
+                        portuguese: 'Descreve um estado mental onde a atenção não está focada no presente, muitas vezes por devaneio, tédio ou preocupação. Pode ser percebido como charmoso ou como falta de seriedade.',
+                        english: 'Describes a mental state where attention is not focused on the present, often due to daydreaming, boredom, or preoccupation. Can be perceived as charming or as a lack of seriousness.'
+                    },
+                    highlightedWords: {
+                        french: 'Lune (lua), Être (ser/estar), Dans (em)',
+                        portuguese: 'Lune (lua), Être (ser/estar), Dans (em)',
+                        english: 'Lune (moon), Être (to be), Dans (in)'
+                    },
+                    usageExamples: {
+                        french: [
+                            'Pendant le cours, il était complètement dans la lune.',
+                            'Arrête d\'être dans la lune et concentre-toi !',
+                            'Elle est souvent dans la lune, c\'est sa nature rêveuse.'
+                        ],
+                        portuguese: [
+                            'Durante a aula, ele estava completamente no mundo da lua.',
+                            'Pare de estar no mundo da lua e se concentre!',
+                            'Ela está frequentemente no mundo da lua, é a natureza sonhadora dela.'
+                        ],
+                        english: [
+                            'During class, he was completely spaced out.',
+                            'Stop daydreaming and concentrate!',
+                            'She\'s often got her head in the clouds, it\'s her dreamy nature.'
+                        ],
+                    },
+                    realLifeUsage: {
+                        quote: '« Le professeur m\'a posé une question, mais j\'étais dans la lune. »',
+                        source: 'Testemunho de estudante (em entrevista sobre vida escolar)',
+                        portugueseExplanation: 'Neste testemunho, o estudante usa a expressão para explicar por que não conseguiu responder a uma pergunta do professor, admitindo que estava distraído e com a mente em outro lugar durante a aula.'
+                    }
+                },
+                rewriteChallenge: 'Agora, tente reescrever a expressão "Être dans la lune" de memória. Como você a escreveria?',
+                frenchExercise: {
+                    question: 'Você está em uma conversa com amigos, mas sua mente está divagando e você não consegue prestar atenção. Como você explicaria sua distração usando "Être dans la lune" ?',
+                    placeholder: 'Écrivez votre resposta aqui...'
+                },
+                frenchExercise2: {
+                    question: 'Seu chefe te pede para fazer uma tarefa importante, mas você está com a cabeça em outro lugar por causa de preocupações pessoais. Como você descreveria seu estado mental para um colega, usando "Être dans la lune" ?',
+                    placeholder: 'Écrivez sua resposta aqui...'
+                }
+            }
+        ];
+
+        // Map for pedagogical point titles
+        const pointTitles = {
+            literalTranslation: { pt: 'Tradução Literal', en: 'Literal Translation' },
+            contextualMeaning: { pt: 'Significado Contextual', en: 'Contextual Meaning' },
+            pronunciationTips: { pt: 'Dicas de Pronúncia', en: 'Pronunciation Tips' },
+            rolePlay: { pt: 'Role Play / Encenação', en: 'Role Play' },
+            psychologicalSubtext: { pt: 'Subtexto Psicológico', en: 'Psychological Subtext' },
+            highlightedWords: { pt: 'Palavras Importantes', en: 'Highlighted Words' },
+            usageExamples: { pt: 'Exemplos de uso', en: 'Usage Examples' },
+            realLifeUsage: { pt: 'Uso em Contexto Real', en: 'Real-Life Usage' },
+            rewriteChallenge: { pt: 'Desafio de Escrita', en: 'Rewrite Challenge' },
+            frenchExercise: { pt: 'Exercício em Francês', en: 'French Exercise' },
+            frenchExercise2: { pt: 'Segundo Exercício em Francês', en: 'Second French Exercise' } // Novo título para o segundo exercício
+        };
+
+        // Function to render the content of the selected expression
+        function renderExpressionContent(expressionData) {
+            const contentDiv = document.getElementById('expression-content-display');
+            if (!contentDiv) return;
+
+            // Handle the special informal-french-intro tab
+            if (expressionData.isInformalTab) {
+                contentDiv.innerHTML = `<div class="informal-french-explanation animated-box">${expressionData.content}</div>`;
+                return;
+            }
+
+            // Build pedagogical points HTML
+            let pedagogicalPointsHtml = `<div class="pedagogical-points-section"><h3><span lang="pt">Pontos Pedagógicos</span> / <span lang="en">Pedagogical Points</span></h3>`;
+            const pointsOrder = [
+                'literalTranslation', 'contextualMeaning', 'pronunciationTips', 'rolePlay',
+                'psychologicalSubtext', 'highlightedWords', 'usageExamples'
+            ];
+            pointsOrder.forEach(pointKey => {
+                const point = expressionData.pedagogicalPoints[pointKey];
+                if (point) {
+                    pedagogicalPointsHtml += `
+                        <div class="animated-box">
+                            <h3>${pointTitles[pointKey].pt ? `<span>${pointTitles[pointKey].pt}</span> / ` : ''}<span lang="en">${pointTitles[pointKey].en}</span></h3>
+                            <div class="language-rows">
+                                <div class="lang-row">
+                                    <span class="lang-label" lang="fr">🇫🇷</span>
+                                    <p lang="fr">${point.french}</p>
+                                </div>
+                                <div class="lang-row">
+                                    <span class="lang-label" lang="pt">🇧🇷</span>
+                                    <p lang="pt">${point.portuguese}</p>
+                                </div>
+                                <div class="lang-row">
+                                    <span class="lang-label" lang="en">🇺🇸</span>
+                                    <p lang="en">${point.english}</p>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }
+            });
+            pedagogicalPointsHtml += `</div>`;
+
+            // Add Real-Life Usage section if it exists
+            let realLifeUsageHtml = '';
+            if (expressionData.pedagogicalPoints.realLifeUsage) {
+                const usage = expressionData.pedagogicalPoints.realLifeUsage;
+                realLifeUsageHtml = `
+                    <div class="real-life-usage-section">
+                        <h3><span lang="pt">Uso em Contexto Real</span> / <span lang="en">Real-Life Usage</span></h3>
+                        <div class="real-life-usage-content animated-box">
+                            <p class="quote">« ${usage.quote} »</p>
+                            <p class="source">Fonte: ${usage.source}</p>
+                            <p class="portuguese-explanation"><strong>Como entender no Brasil:</strong> ${usage.portugueseExplanation}</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Add Rewrite Challenge section if it exists
+            let rewriteChallengeHtml = '';
+            if (expressionData.rewriteChallenge) {
+                const mainExpressionFrench = expressionData.mainExpression.split('—')[0].trim();
+                rewriteChallengeHtml = `
+                    <div class="rewrite-challenge-section">
+                        <h3><span lang="pt">Desafio de Escrita</span> / <span lang="en">Rewrite Challenge</span></h3>
+                        <div class="rewrite-challenge-content animated-box">
+                            <p>${expressionData.rewriteChallenge}</p>
+                            <input type="text" id="rewriteInput" placeholder="Escreva a expressão aqui..." aria-label="Escreva a expressão francesa">
+                            <button class="reveal-answer-button" onclick="revealAnswer('${mainExpressionFrench}')">Revelar Resposta</button>
+                            <p class="correct-expression" id="correctAnswer"><strong>Resposta Correta:</strong> <span lang="fr">${mainExpressionFrench}</span></p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Add French Exercise section if it exists
+            let frenchExerciseHtml = '';
+            if (expressionData.frenchExercise) {
+                frenchExerciseHtml = `
+                    <div class="french-exercise-section">
+                        <h3><span lang="pt">Exercício em Francês</span> / <span lang="en">French Exercise</span></h3>
+                        <div class="french-exercise-content animated-box">
+                            <p lang="fr">${expressionData.frenchExercise.question}</p>
+                            <textarea id="frenchExerciseInput" placeholder="${expressionData.frenchExercise.placeholder}" aria-label="Escreva sua resposta em francês"></textarea>
+                            <button class="submit-exercise-button" onclick="submitFrenchExercise('frenchExerciseInput', 'exerciseFeedback')">Enviar Resposta</button>
+                            <p class="exercise-feedback" id="exerciseFeedback">Seu professor Daby analisará sua resposta!</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Add Second French Exercise section if it exists
+            let frenchExercise2Html = '';
+            if (expressionData.frenchExercise2) {
+                frenchExercise2Html = `
+                    <div class="french-exercise-section-2">
+                        <h3><span lang="pt">Segundo Exercício em Francês</span> / <span lang="en">Second French Exercise</span></h3>
+                        <div class="french-exercise-content-2 animated-box">
+                            <p lang="fr">${expressionData.frenchExercise2.question}</p>
+                            <textarea id="frenchExercise2Input" placeholder="${expressionData.frenchExercise2.placeholder}" aria-label="Escreva sua resposta em francês"></textarea>
+                            <button class="submit-exercise-button-2" onclick="submitFrenchExercise('frenchExercise2Input', 'exerciseFeedback2')">Enviar Resposta</button>
+                            <p class="exercise-feedback" id="exerciseFeedback2">Seu professor Daby analisará sua resposta!</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Add Brazilian Pronunciation Guide if it exists
+            let brazilianPronunciationGuideHtml = '';
+            if (expressionData.brazilianPronunciationGuide) {
+                brazilianPronunciationGuideHtml = `
+                    <div class="brazilian-pronunciation-guide">
+                        <strong>Dica de Pronúncia para Brasileiros:</strong> ${expressionData.brazilianPronunciationGuide}
+                    </div>
+                `;
+            }
+
+
+            // Main content structure for regular tabs
+            contentDiv.innerHTML = `
+                <h2 class="expression-title">${expressionData.mainExpression.split('—')[0].trim()}</h2>
+                <p style="text-align: center; color: var(--accent-yello); font-size: 1.2rem; margin-top: -20px; margin-bottom: 30px;">${expressionData.mainExpression.split('—')[1].trim()}</p>
+
+                ${brazilianPronunciationGuideHtml}
+
+                <div class="scenario-section">
+                    <h3><span lang="pt">Cenário</span> / <span lang="en">Scenario</span></h3>
+                    <div class="language-rows">
+                        <div class="lang-row">
+                            <span class="lang-label" lang="fr">🇫🇷</span>
+                            <p lang="fr">${expressionData.scenario.french}</p>
+                        </div>
+                        <div class="lang-row">
+                            <span class="lang-label" lang="pt">🇧🇷</span>
+                            <p lang="pt">${expressionData.scenario.portuguese}</p>
+                        </div>
+                        <div class="lang-row">
+                            <span class="lang-label" lang="en">🇺🇸</span>
+                            <p lang="en">${expressionData.scenario.english}</p>
+                        </div>
+                    </div>
+                </div>
+
+                ${pedagogicalPointsHtml}
+                ${realLifeUsageHtml}
+                ${rewriteChallengeHtml}
+                ${frenchExerciseHtml}
+                ${frenchExercise2Html} <!-- Adiciona a nova seção de exercício aqui -->
+            `;
+        }
+
+        // Function to reveal the correct answer for the rewrite challenge
+        function revealAnswer(correctExpression) {
+            const correctAnswerElement = document.getElementById('correctAnswer');
+            if (correctAnswerElement) {
+                correctAnswerElement.style.display = 'block'; // Mostra a resposta
+            }
+            const rewriteInput = document.getElementById('rewriteInput');
+            if (rewriteInput) {
+                rewriteInput.value = correctExpression; // Preenche o input com a resposta correta
+                rewriteInput.readOnly = true; // Torna o input somente leitura
+            }
+        }
+
+        // Function to handle the submission of the French exercise
+        function submitFrenchExercise(inputId, feedbackId) {
+            const exerciseInput = document.getElementById(inputId);
+            const feedbackElement = document.getElementById(feedbackId);
+            if (exerciseInput && feedbackElement) {
+                const studentAnswer = exerciseInput.value.trim();
+                if (studentAnswer === '') {
+                    feedbackElement.textContent = 'Por favor, escreva sua resposta antes de enviar.';
+                    feedbackElement.style.color = 'var(--accent-pink)';
+                } else {
+                    feedbackElement.textContent = 'Sua resposta foi enviada! Seu professor Daby analisará sua resposta e fornecerá feedback em breve. Continue praticando!';
+                    feedbackElement.style.color = 'var(--accent-cyan)';
+                    exerciseInput.readOnly = true; // Impede edições após o envio
+                    // Aqui você poderia adicionar lógica para enviar a resposta para um backend, etc.
+                }
+                feedbackElement.style.display = 'block';
+            }
+        }
+
+        // Function to set the active expression and render its content
+        function setActiveExpression(id) {
+            const buttons = document.querySelectorAll('.expression-navigation button');
+            buttons.forEach(button => {
+                if (button.dataset.id === id) {
+                    button.classList.add('active');
+                } else {
+                    button.classList.remove('active');
+                }
+            });
+
+            const selectedExpression = allExpressionsData.find(expr => expr.id === id);
+            renderExpressionContent(selectedExpression);
+        }
+
+        // Initialize the navigation and first expression on DOMContentLoaded
+        document.addEventListener('DOMContentLoaded', () => {
+            const navContainer = document.getElementById('expression-navigation');
+            if (navContainer) {
+                allExpressionsData.forEach(expression => {
+                    const button = document.createElement('button');
+                    button.dataset.id = expression.id;
+                    // Use o mainExpression completo para o botão, ou a parte antes do '—' se for uma expressão
+                    button.textContent = expression.isInformalTab ? expression.mainExpression : expression.mainExpression.split('—')[0].trim();
+                    button.onclick = () => setActiveExpression(expression.id);
+                    navContainer.appendChild(button);
+                });
+            }
+            // Set the first expression (Informal French Intro) as active initially
+            setActiveExpression(allExpressionsData[0].id);
+        });
+    </script>
+</body>
+</html>
